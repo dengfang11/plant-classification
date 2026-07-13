@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-label="植物详情标本底图">
+  <rect width="720" height="520" fill="#f3ecd9"/>
+  <path d="M82 452 C180 330 140 214 276 134 C356 88 432 96 546 54" fill="none" stroke="#496445" stroke-width="5" stroke-linecap="round"/>
+  <g fill="none" stroke="#526d4b" stroke-width="2.2">
+    <path d="M250 150 C132 114 68 152 44 238 C142 266 216 238 250 150Z"/>
+    <path d="M300 118 C286 36 334 -10 422 -4 C416 90 376 128 300 118Z"/>
+    <path d="M386 96 C486 54 588 72 658 146 C546 186 456 168 386 96Z"/>
+    <path d="M198 292 C104 292 40 348 30 430 C130 438 194 390 198 292Z"/>
+    <path d="M304 246 C416 236 504 298 542 402 C422 400 338 356 304 246Z"/>
+  </g>
+  <g fill="#c1954f" opacity=".45">
+    <circle cx="88" cy="74" r="5"/>
+    <circle cx="632" cy="74" r="5"/>
+    <circle cx="88" cy="446" r="5"/>
+    <circle cx="632" cy="446" r="5"/>
+  </g>
+  <g fill="none" stroke="#8a6a38" opacity=".34">
+    <path d="M42 42H678V478H42Z"/>
+    <path d="M78 78H642V442H78Z"/>
+  </g>
+</svg>

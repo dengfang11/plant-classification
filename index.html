@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="基于 APG IV 与本地文章数据的被子植物常见科野外判别检索工具。"
+    />
+    <title>被子植物科级判别典藏</title>
+    <link rel="stylesheet" href="./styles.css?v=aligned-20260714-3" />
+    <style id="layout-alignment-overrides">
+      :root {
+        --content-max: 1320px;
+        --page-gutter: clamp(1rem, 3vw, 2.75rem);
+        --page-block-gap: 2rem;
+        --workbench-left: 400px;
+        --workbench-right: minmax(0, 1fr);
+        --workbench-gap: 1.5rem;
+        --panel-pad-x: 1.5rem;
+        --panel-pad-y: 1rem;
+        --panel-header-min: 5rem;
+        --results-list: 340px;
+        --results-detail: minmax(0, 1fr);
+      }
+
+      .header-inner,
+      .cabinet-strip,
+      .app-shell {
+        width: min(var(--content-max), calc(100vw - var(--page-gutter) - var(--page-gutter))) !important;
+        margin-inline: auto !important;
+      }
+
+      .site-header {
+        padding: var(--page-gutter) !important;
+      }
+
+      .header-inner {
+        display: grid !important;
+        grid-template-columns: var(--workbench-left) var(--workbench-right) !important;
+        grid-template-areas:
+          "brand visual"
+          "actions visual"
+          "metrics visual" !important;
+        column-gap: var(--workbench-gap) !important;
+        row-gap: 1rem !important;
+        min-height: 356px !important;
+        border: 1px solid oklch(0.53 0.057 78 / 0.58) !important;
+        border-radius: var(--radius) !important;
+        background:
+          linear-gradient(90deg, oklch(0.12 0.025 154 / 0.94), oklch(0.18 0.039 153 / 0.74)),
+          oklch(0.105 0.026 154 / 0.88) !important;
+        padding: 1.5rem !important;
+        box-shadow: var(--shadow-panel) !important;
+      }
+
+      .brand-block {
+        grid-area: brand !important;
+        max-width: 100% !important;
+      }
+
+      .hero-specimen {
+        grid-area: visual !important;
+        min-height: 306px !important;
+        max-height: 330px !important;
+      }
+
+      .hero-specimen img {
+        min-height: 306px !important;
+      }
+
+      .header-actions {
+        grid-area: actions !important;
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 0.5rem !important;
+      }
+
+      .button {
+        white-space: nowrap !important;
+      }
+
+      .button-primary {
+        grid-column: 1 / -1 !important;
+      }
+
+      .cabinet-strip {
+        grid-area: metrics !important;
+        display: grid !important;
+        width: 100% !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        margin-block-start: 1rem !important;
+        margin-block-end: 0 !important;
+        border: 1px solid oklch(0.53 0.057 78 / 0.58) !important;
+      }
+
+      .cabinet-strip > div {
+        padding-inline: var(--panel-pad-x) !important;
+      }
+
+      .app-shell {
+        display: grid !important;
+        grid-template-columns: var(--workbench-left) var(--workbench-right) !important;
+        gap: var(--workbench-gap) !important;
+        align-items: start !important;
+        padding-block: 0 3rem !important;
+      }
+
+      .panel-heading,
+      .results-toolbar {
+        min-height: var(--panel-header-min) !important;
+        padding: var(--panel-pad-y) var(--panel-pad-x) !important;
+      }
+
+      .trait-form,
+      .detail-sheet,
+      .empty-detail {
+        padding: var(--panel-pad-x) !important;
+      }
+
+      .taxonomy-plate,
+      .content-grid {
+        display: grid !important;
+        grid-template-columns: var(--results-list) var(--results-detail) !important;
+        gap: 0 !important;
+      }
+
+      .taxonomy-plate {
+        padding: 0 !important;
+      }
+
+      .taxonomy-copy {
+        min-height: 5.25rem !important;
+        display: grid !important;
+        align-content: center !important;
+        border-inline-end: 1px solid var(--line) !important;
+        padding: var(--panel-pad-y) var(--panel-pad-x) !important;
+      }
+
+      .taxonomy-ribbon {
+        min-height: 5.25rem !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+      }
+
+      .result-list {
+        padding: var(--panel-pad-y) var(--panel-pad-x) !important;
+      }
+
+      .family-detail {
+        display: grid !important;
+      }
+
+      @media (max-width: 1180px) {
+        :root {
+          --workbench-left: 340px;
+          --results-list: 300px;
+        }
+
+        .header-inner {
+          min-height: 330px !important;
+        }
+
+        .app-shell {
+          grid-template-columns: 1fr !important;
+        }
+      }
+
+      @media (max-width: 820px) {
+        :root {
+          --workbench-left: minmax(0, 1fr);
+          --results-list: minmax(0, 1fr);
+          --panel-pad-x: 1rem;
+        }
+
+        .header-inner {
+          grid-template-columns: 1fr !important;
+          grid-template-areas:
+            "brand"
+            "visual"
+            "actions"
+            "metrics" !important;
+          min-height: 0 !important;
+          padding: 1rem !important;
+        }
+
+        .cabinet-strip,
+        .taxonomy-plate,
+        .content-grid {
+          grid-template-columns: 1fr !important;
+        }
+
+        .taxonomy-copy {
+          border-inline-end: 0 !important;
+          border-block-end: 1px solid var(--line) !important;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .header-actions {
+          grid-template-columns: 1fr !important;
+        }
+      }
+    </style>
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body class="layout-v3">
+    <a class="skip-link" href="#trait-form">跳到特征输入</a>
+    <canvas id="living-backdrop" class="living-backdrop" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-block" aria-label="站点标题">
+          <p class="archive-code">APG IV FIELD CABINET</p>
+          <h1>被子植物科级判别典藏</h1>
+          <p class="brand-subtitle">野外观察 · 六类特征 · 科级候选</p>
+        </div>
+
+        <figure class="hero-specimen" aria-label="植物标本展柜视觉">
+          <img src="./assets/hero-cabinet.svg" alt="复古植物标本展柜，展示木兰科、唇形科和菊科植物标本" />
+          <figcaption>Botanical archive wall · APG IV</figcaption>
+        </figure>
+
+        <div class="header-actions" aria-label="常用操作">
+          <button class="button button-secondary" type="button" id="sample-lamiaceae">
+            载入唇形科样例
+          </button>
+          <button class="button button-secondary" type="button" id="sample-magnolia">
+            载入木兰科样例
+          </button>
+          <button class="button button-primary" type="button" id="reset-all">
+            清空
+          </button>
+        </div>
+
+        <div class="cabinet-strip" aria-label="数据概览">
+          <div>
+            <span class="metric-value" id="family-count">155</span>
+            <span class="metric-label">科</span>
+          </div>
+          <div>
+            <span class="metric-value" id="order-count">49</span>
+            <span class="metric-label">目</span>
+          </div>
+          <div>
+            <span class="metric-value">6</span>
+            <span class="metric-label">判别字段</span>
+          </div>
+          <div class="source-chip">本地文章数据</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section class="control-panel" aria-labelledby="input-title">
+        <div class="panel-heading">
+          <div>
+            <p class="section-label">FIELD NOTES</p>
+            <h2 id="input-title">特征输入</h2>
+          </div>
+          <div class="match-mode">
+            <input type="checkbox" id="hits-only" checked />
+            <label for="hits-only">仅显示命中</label>
+          </div>
+        </div>
+
+        <form id="trait-form" class="trait-form">
+          <label class="global-search">
+            <span>科名、目名或任意关键词</span>
+            <input
+              id="global-query"
+              type="search"
+              autocomplete="off"
+              placeholder="例如：菊科、肉穗花序、托叶环痕"
+            />
+          </label>
+
+          <div class="filter-row" aria-label="分类筛选">
+            <label>
+              <span>主类群</span>
+              <select id="section-filter">
+                <option value="all">全部主类群</option>
+              </select>
+            </label>
+            <label>
+              <span>目</span>
+              <select id="order-filter">
+                <option value="all">全部目</option>
+              </select>
+            </label>
+          </div>
+
+          <div id="trait-fields" class="trait-fields"></div>
+        </form>
+      </section>
+
+      <section class="results-panel" aria-labelledby="results-title">
+        <div class="results-toolbar">
+          <div>
+            <p class="section-label">RANKED CABINET</p>
+            <h2 id="results-title">候选科</h2>
+          </div>
+          <p id="result-summary" class="result-summary" aria-live="polite">等待输入特征</p>
+        </div>
+
+        <div class="taxonomy-plate" aria-labelledby="taxonomy-title">
+          <div class="taxonomy-copy">
+            <h3 id="taxonomy-title">APG IV 分类条带</h3>
+            <p id="taxonomy-caption">每段宽度按本地资料中收录的科数计算。</p>
+          </div>
+          <div id="taxonomy-ribbon" class="taxonomy-ribbon" role="group" aria-label="按主类群筛选"></div>
+        </div>
+
+        <div class="content-grid">
+          <div class="result-list-shell" aria-label="候选科列表">
+            <div id="result-list" class="result-list"></div>
+          </div>
+
+          <article id="family-detail" class="family-detail" aria-labelledby="detail-title">
+            <div class="empty-detail">
+              <img class="empty-specimen-image" src="./assets/empty-specimen.svg" alt="" aria-hidden="true" />
+              <p class="section-label">SPECIMEN SHEET</p>
+              <h2 id="detail-title">选择一个候选科</h2>
+              <p>输入观察特征后，候选科的判别依据会在这里展开。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
