@@ -4,7 +4,7 @@
 
 ## 使用
 
-直接用浏览器打开 `index.html`。
+直接用浏览器打开 "https://dengfang11.github.io/plant-classification/"
 
 输入观察到的六类特征：
 
