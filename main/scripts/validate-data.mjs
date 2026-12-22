@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
 
-const code = readFileSync(new URL("../data.js", import.meta.url), "utf8");
+const code = readFileSync(new URL("../../data/data.js", import.meta.url), "utf8");
 const sandbox = { window: {} };
 vm.runInNewContext(code, sandbox);
 
@@ -16,7 +16,7 @@ if (data.families.length !== 154) {
   errors.push(`Expected 154 families from the parsed document; found ${data.families.length}.`);
 }
 
-const catalog = readFileSync(new URL("./apg4.tsv",import.meta.url),"utf8").trimEnd();
+const catalog = readFileSync(new URL("../../data/apg4.tsv",import.meta.url),"utf8").trimEnd();
 const current = data.families.map(f=>[f.nameCn,f.nameLatin,f.orderCn,f.orderLatin,f.section,f.clade].join("\t").trimEnd()).join("\n").trimEnd();
 if (catalog!==current) errors.push("Taxonomy differs from reviewed APG IV subset.");
 if (data.meta.familyCount!==154 || data.orders.length!==49 ||

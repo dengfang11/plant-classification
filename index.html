@@ -8,7 +8,7 @@
       content="基于 APG IV 与本地文章数据的被子植物常见科野外判别检索工具。"
     />
     <title>被子植物科级判别典藏</title>
-    <link rel="stylesheet" href="./styles.css?v=aligned-20260714-3" />
+    <link rel="stylesheet" href="./style/styles.css?v=aligned-20260714-3" />
     <style id="layout-alignment-overrides">
       :root {
         --content-max: 1320px;
@@ -202,11 +202,11 @@
         }
       }
     </style>
-    <script src="./data.js" defer></script>
-    <script src="./vocabulary.js" defer></script>
-    <script src="./matching.js" defer></script>
-    <script src="./scoring.js" defer></script>
-    <script src="./app.js" defer></script>
+    <script src="./data/data.js" defer></script>
+    <script src="./main/vocabulary.js" defer></script>
+    <script src="./main/matching.js" defer></script>
+    <script src="./main/scoring.js" defer></script>
+    <script src="./main/app.js" defer></script>
   </head>
   <body class="layout-v3">
     <a class="skip-link" href="#trait-form">跳到特征输入</a>
@@ -221,7 +221,7 @@
         </div>
 
         <figure class="hero-specimen" aria-label="植物标本展柜视觉">
-          <img src="./assets/hero-cabinet.svg" alt="复古植物标本展柜，展示木兰科、唇形科和菊科植物标本" />
+          <img src="./style/assets/hero-cabinet.svg" alt="复古植物标本展柜，展示木兰科、唇形科和菊科植物标本" />
           <figcaption>Botanical archive wall · APG IV</figcaption>
         </figure>
 
@@ -322,7 +322,7 @@
 
           <article id="family-detail" class="family-detail" aria-labelledby="detail-title">
             <div class="empty-detail">
-              <img class="empty-specimen-image" src="./assets/empty-specimen.svg" alt="" aria-hidden="true" />
+              <img class="empty-specimen-image" src="./style/assets/empty-specimen.svg" alt="" aria-hidden="true" />
               <p class="section-label">SPECIMEN SHEET</p>
               <h2 id="detail-title">选择一个候选科</h2>
               <p>输入观察特征后，候选科的判别依据会在这里展开。</p>

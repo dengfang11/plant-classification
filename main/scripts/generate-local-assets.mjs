@@ -2,8 +2,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const assetsDir = path.join(root, "assets");
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+const assetsDir = path.join(root, "style", "assets");
 mkdirSync(assetsDir, { recursive: true });
 
 function save(name, svg) {

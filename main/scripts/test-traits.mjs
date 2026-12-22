@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 globalThis.window={};
-for (const file of ["data","vocabulary","matching","scoring"]) await import("../"+file+".js");
+await import("../../data/data.js");
+for (const file of ["vocabulary","matching","scoring"]) await import("../"+file+".js");
 const {query,compare,scoreFamily,fieldConfig}=window.Botany;
 const cases=[
   ["2 强雄蕊","二强雄蕊","一致","花部构造"],

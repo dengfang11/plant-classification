@@ -5,9 +5,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.resolve(__dirname, "..");
+const root = path.resolve(__dirname, "../..");
 const sourceDoc = path.resolve(root, "..", "被子植物常见科分类特征_副本2.docx");
-const outFile = path.join(root, "data.js");
+const outFile = path.join(root, "data", "data.js");
 
 const text = execFileSync("textutil", ["-convert", "txt", "-stdout", sourceDoc], {
   encoding: "utf8",

@@ -382,7 +382,7 @@
     els.detail.innerHTML = `
       <div class="detail-sheet" style="--specimen-hue:${hue}; --plate-position:${platePosition}">
         <div class="detail-visual" aria-hidden="true">
-          <img src="./assets/detail-plate.svg" alt="" />
+          <img src="./style/assets/detail-plate.svg" alt="" />
         </div>
         <header class="specimen-head">
           <div>
