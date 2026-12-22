@@ -12,11 +12,12 @@ window.BOTANY_DATA = {
       "果实类型",
       "特殊特征"
     ],
-    "familyCount": 155
+    "familyCount": 154
   },
   "sections": [
     "被子植物基部群",
     "木兰类",
+    "金粟兰类",
     "单子叶植物",
     "金鱼藻类",
     "真双子叶植物"
@@ -61,7 +62,7 @@ window.BOTANY_DATA = {
     {
       "nameCn": "金粟兰目",
       "nameLatin": "Chloranthales",
-      "section": "木兰类",
+      "section": "金粟兰类",
       "count": 1
     },
     {
@@ -74,19 +75,19 @@ window.BOTANY_DATA = {
       "nameCn": "泽泻目",
       "nameLatin": "Alismatales",
       "section": "单子叶植物",
-      "count": 4
+      "count": 3
     },
     {
       "nameCn": "薯蓣目",
       "nameLatin": "Dioscoreales",
       "section": "单子叶植物",
-      "count": 2
+      "count": 1
     },
     {
       "nameCn": "露兜树目",
       "nameLatin": "Pandanales",
       "section": "单子叶植物",
-      "count": 1
+      "count": 2
     },
     {
       "nameCn": "百合目",
@@ -409,9 +410,9 @@ window.BOTANY_DATA = {
         "花序类型": "花常单生叶腋，或2-5朵簇生，或呈聚伞花序状",
         "花部构造": "花两性或单性异株；花被片5-33枚，常成数轮，覆瓦状排列；雄蕊5-60枚，直立，花药4囊2室，纵裂；心皮7-120枚，离生，单轮至多轮排列，胚珠1-3颗",
         "果实类型": "聚合蓇葖果，或心皮连合成肉质球状体或肉质延长状",
-        "特殊特征": "含五味子属Schisandra和八角属Illicium（八角Illicium verum为重要香料）；不少种类具药用价值 木兰类是被子植物中较早分化出来的一个主要分支，多为木本，花被常为离生，雄蕊和心皮多为多数离生，保留了较多的原始特征。包括白樟目、胡椒目、木兰目和金粟兰目。"
+        "特殊特征": "含五味子属Schisandra和八角属Illicium（八角Illicium verum为重要香料）；不少种类具药用价值"
       },
-      "searchText": "五味子科 Schisandraceae 被子植物基部群 木兰藤目 Austrobaileyales 常绿或落叶，木质藤本，或小乔木 单叶，互生或聚生于短枝上，全缘或具齿，羽状脉；无托叶 花常单生叶腋，或2-5朵簇生，或呈聚伞花序状 花两性或单性异株；花被片5-33枚，常成数轮，覆瓦状排列；雄蕊5-60枚，直立，花药4囊2室，纵裂；心皮7-120枚，离生，单轮至多轮排列，胚珠1-3颗 聚合蓇葖果，或心皮连合成肉质球状体或肉质延长状 含五味子属Schisandra和八角属Illicium（八角Illicium verum为重要香料）；不少种类具药用价值 木兰类是被子植物中较早分化出来的一个主要分支，多为木本，花被常为离生，雄蕊和心皮多为多数离生，保留了较多的原始特征。包括白樟目、胡椒目、木兰目和金粟兰目。"
+      "searchText": "五味子科 Schisandraceae 被子植物基部群 木兰藤目 Austrobaileyales 常绿或落叶，木质藤本，或小乔木 单叶，互生或聚生于短枝上，全缘或具齿，羽状脉；无托叶 花常单生叶腋，或2-5朵簇生，或呈聚伞花序状 花两性或单性异株；花被片5-33枚，常成数轮，覆瓦状排列；雄蕊5-60枚，直立，花药4囊2室，纵裂；心皮7-120枚，离生，单轮至多轮排列，胚珠1-3颗 聚合蓇葖果，或心皮连合成肉质球状体或肉质延长状 含五味子属Schisandra和八角属Illicium（八角Illicium verum为重要香料）；不少种类具药用价值"
     },
     {
       "id": "family-006",
@@ -570,7 +571,7 @@ window.BOTANY_DATA = {
       "number": 14,
       "nameCn": "金粟兰科",
       "nameLatin": "Chloranthaceae",
-      "section": "木兰类",
+      "section": "金粟兰类",
       "clade": "",
       "orderCn": "金粟兰目",
       "orderLatin": "Chloranthales",
@@ -580,9 +581,9 @@ window.BOTANY_DATA = {
         "花序类型": "穗状花序或圆锥花序，顶生或腋生",
         "花部构造": "花小，两性或单性，无花被；雄蕊1-3枚，花丝连合或离生，花药1-2室，直立或侧向；子房下位，1室，柱头宿存",
         "果实类型": "核果或小坚果",
-        "特殊特征": "花高度退化，无花被；金粟兰Chloranthus spicatus具芳香，常栽培观赏 单子叶植物是被子植物两大主要分支之一，种子具1枚子叶，茎内维管束散生，叶脉常为平行脉或弧形脉，花部常3基数。包括菖蒲目、泽泻目、薯蓣目、露兜树目、百合目、天门冬目、棕榈目、鸭跖草目、姜目和禾本目。"
+        "特殊特征": "花高度退化，无花被；金粟兰Chloranthus spicatus具芳香，常栽培观赏"
       },
-      "searchText": "金粟兰科 Chloranthaceae 木兰类 金粟兰目 Chloranthales 草本、亚灌木或灌木 单叶，对生，边缘具锯齿；托叶小，钻形 穗状花序或圆锥花序，顶生或腋生 花小，两性或单性，无花被；雄蕊1-3枚，花丝连合或离生，花药1-2室，直立或侧向；子房下位，1室，柱头宿存 核果或小坚果 花高度退化，无花被；金粟兰Chloranthus spicatus具芳香，常栽培观赏 单子叶植物是被子植物两大主要分支之一，种子具1枚子叶，茎内维管束散生，叶脉常为平行脉或弧形脉，花部常3基数。包括菖蒲目、泽泻目、薯蓣目、露兜树目、百合目、天门冬目、棕榈目、鸭跖草目、姜目和禾本目。"
+      "searchText": "金粟兰科 Chloranthaceae 金粟兰类 金粟兰目 Chloranthales 草本、亚灌木或灌木 单叶，对生，边缘具锯齿；托叶小，钻形 穗状花序或圆锥花序，顶生或腋生 花小，两性或单性，无花被；雄蕊1-3枚，花丝连合或离生，花药1-2室，直立或侧向；子房下位，1室，柱头宿存 核果或小坚果 花高度退化，无花被；金粟兰Chloranthus spicatus具芳香，常栽培观赏"
     },
     {
       "id": "family-015",
@@ -658,26 +659,32 @@ window.BOTANY_DATA = {
         "果实类型": "浆果，密集于肉穗花序上",
         "特殊特征": "佛焰苞+肉穗花序为独特识别特征；常见属：芋属Colocasia（芋头）、魔芋属Amorphophallus、龟背竹属Monstera、绿萝Epipremnum、海芋Alocasia、半夏Pinellia"
       },
-      "searchText": "天南星科 Araceae 单子叶植物 泽泻目 Alismatales 多年生草本，稀木质藤本；常具根状茎、块茎或鳞茎；常含草酸钙针晶（汁液刺激皮肤） 单叶或复叶，常基生；叶片形态多变（箭形、心形、掌状裂、羽状全裂等）；叶柄长，常具鞘 肉穗花序，生于各式佛焰苞内（为天南星科的标志性特征）；佛焰苞色彩艳丽或绿色 花小，两性或单性（常下部为雌花，上部为雄花，顶端为不育附属体）；花被缺或4-6枚；雄蕊1-8枚；子房上位或下位，1-多室 浆果，密集于肉穗花序上 佛焰苞+肉穗花序为独特识别特征；常见属：芋属Colocasia（芋头）、魔芋属Amorphophallus、龟背竹属Monstera、绿萝Epipremnum、海芋Alocasia、半夏Pinellia"
-    },
-    {
-      "id": "family-019",
-      "number": 19,
-      "nameCn": "浮萍科",
-      "nameLatin": "Lemnaceae",
-      "section": "单子叶植物",
-      "clade": "",
-      "orderCn": "泽泻目",
-      "orderLatin": "Alismatales",
-      "traits": {
-        "植株类型": "极小型的漂浮水生草本；植物体退化为叶状体（无茎叶分化），根丝状，1条或多条",
-        "叶形": "叶状体扁平，椭圆形、卵形或长圆形，绿色，背面有时紫色",
-        "花序类型": "花单生于叶状体边缘的囊内，极少开花",
-        "花部构造": "花极小，简化；雄花1朵，仅1枚雄蕊；雌花1朵，具1个弯生胚珠",
-        "果实类型": "胞果",
-        "特殊特征": "被子植物中最小的植物之一；营养繁殖为主；浮萍Lemna、紫萍Spirodela为常见水面漂浮植物"
-      },
-      "searchText": "浮萍科 Lemnaceae 单子叶植物 泽泻目 Alismatales 极小型的漂浮水生草本；植物体退化为叶状体（无茎叶分化），根丝状，1条或多条 叶状体扁平，椭圆形、卵形或长圆形，绿色，背面有时紫色 花单生于叶状体边缘的囊内，极少开花 花极小，简化；雄花1朵，仅1枚雄蕊；雌花1朵，具1个弯生胚珠 胞果 被子植物中最小的植物之一；营养繁殖为主；浮萍Lemna、紫萍Spirodela为常见水面漂浮植物"
+      "searchText": "天南星科 Araceae 单子叶植物 泽泻目 Alismatales 浮萍科 Lemnaceae 浮萍亚科 Lemnoideae 多年生草本，稀木质藤本；常具根状茎、块茎或鳞茎；常含草酸钙针晶（汁液刺激皮肤） 单叶或复叶，常基生；叶片形态多变（箭形、心形、掌状裂、羽状全裂等）；叶柄长，常具鞘 肉穗花序，生于各式佛焰苞内（为天南星科的标志性特征）；佛焰苞色彩艳丽或绿色 花小，两性或单性（常下部为雌花，上部为雄花，顶端为不育附属体）；花被缺或4-6枚；雄蕊1-8枚；子房上位或下位，1-多室 浆果，密集于肉穗花序上 佛焰苞+肉穗花序为独特识别特征；常见属：芋属Colocasia（芋头）、魔芋属Amorphophallus、龟背竹属Monstera、绿萝Epipremnum、海芋Alocasia、半夏Pinellia 极小型的漂浮水生草本；植物体退化为叶状体（无茎叶分化），根丝状，1条或多条 叶状体扁平，椭圆形、卵形或长圆形，绿色，背面有时紫色 花单生于叶状体边缘的囊内，极少开花 花极小，简化；雄花1朵，仅1枚雄蕊；雌花1朵，具1个弯生胚珠 胞果 被子植物中最小的植物之一；营养繁殖为主；浮萍Lemna、紫萍Spirodela为常见水面漂浮植物",
+      "aliases": [
+        "浮萍科",
+        "Lemnaceae",
+        "浮萍亚科",
+        "Lemnoideae"
+      ],
+      "supplement": {
+        "id": "family-019",
+        "number": 19,
+        "nameCn": "浮萍科",
+        "nameLatin": "Lemnaceae",
+        "section": "单子叶植物",
+        "clade": "",
+        "orderCn": "泽泻目",
+        "orderLatin": "Alismatales",
+        "traits": {
+          "植株类型": "极小型的漂浮水生草本；植物体退化为叶状体（无茎叶分化），根丝状，1条或多条",
+          "叶形": "叶状体扁平，椭圆形、卵形或长圆形，绿色，背面有时紫色",
+          "花序类型": "花单生于叶状体边缘的囊内，极少开花",
+          "花部构造": "花极小，简化；雄花1朵，仅1枚雄蕊；雌花1朵，具1个弯生胚珠",
+          "果实类型": "胞果",
+          "特殊特征": "被子植物中最小的植物之一；营养繁殖为主；浮萍Lemna、紫萍Spirodela为常见水面漂浮植物"
+        },
+        "searchText": "浮萍科 Lemnaceae 单子叶植物 泽泻目 Alismatales 极小型的漂浮水生草本；植物体退化为叶状体（无茎叶分化），根丝状，1条或多条 叶状体扁平，椭圆形、卵形或长圆形，绿色，背面有时紫色 花单生于叶状体边缘的囊内，极少开花 花极小，简化；雄花1朵，仅1枚雄蕊；雌花1朵，具1个弯生胚珠 胞果 被子植物中最小的植物之一；营养繁殖为主；浮萍Lemna、紫萍Spirodela为常见水面漂浮植物"
+      }
     },
     {
       "id": "family-020",
@@ -705,8 +712,8 @@ window.BOTANY_DATA = {
       "nameLatin": "Stemonaceae",
       "section": "单子叶植物",
       "clade": "",
-      "orderCn": "薯蓣目",
-      "orderLatin": "Dioscoreales",
+      "orderCn": "露兜树目",
+      "orderLatin": "Pandanales",
       "traits": {
         "植株类型": "多年生草本，直立或攀援；常具肉质块根",
         "叶形": "单叶，互生、对生或轮生，全缘，具弧形脉或羽状脉",
@@ -715,7 +722,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": ""
       },
-      "searchText": "百部科 Stemonaceae 单子叶植物 薯蓣目 Dioscoreales 多年生草本，直立或攀援；常具肉质块根 单叶，互生、对生或轮生，全缘，具弧形脉或羽状脉 花单生或排成总状、聚伞花序，腋生或贴生于叶柄上 花两性；花被片4枚；雄蕊4枚；子房上位或半下位，1-2室 蒴果"
+      "searchText": "百部科 Stemonaceae 单子叶植物 露兜树目 Pandanales 多年生草本，直立或攀援；常具肉质块根 单叶，互生、对生或轮生，全缘，具弧形脉或羽状脉 花单生或排成总状、聚伞花序，腋生或贴生于叶柄上 花两性；花被片4枚；雄蕊4枚；子房上位或半下位，1-2室 蒴果"
     },
     {
       "id": "family-022",
@@ -1152,7 +1159,10 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，3瓣裂",
         "特殊特征": ""
       },
-      "searchText": "灯心草科 Juncaceae 单子叶植物 禾本目 Poales 多年生或一年生草本；茎圆柱形，中空或实心，具节 叶基生或茎生，线形，扁平或圆柱形，全缘，具鞘；有时退化仅存茎 聚伞花序或圆锥花序，稀头状花序 花小，两性；花被片6枚，2轮，革质或膜质，绿色或褐色；雄蕊6枚或3枚；子房上位，1室或3室 蒴果，3瓣裂"
+      "searchText": "灯心草科 Juncaceae 单子叶植物 禾本目 Poales 灯芯草科 多年生或一年生草本；茎圆柱形，中空或实心，具节 叶基生或茎生，线形，扁平或圆柱形，全缘，具鞘；有时退化仅存茎 聚伞花序或圆锥花序，稀头状花序 花小，两性；花被片6枚，2轮，革质或膜质，绿色或褐色；雄蕊6枚或3枚；子房上位，1室或3室 蒴果，3瓣裂",
+      "aliases": [
+        "灯芯草科"
+      ]
     },
     {
       "id": "family-045",
@@ -1207,9 +1217,9 @@ window.BOTANY_DATA = {
         "花序类型": "花单生叶腋，无柄",
         "花部构造": "花小，单性，雌雄同株或异株，无花被；雄花：具10-20枚雄蕊，无花丝；雌花：心皮1枚，子房上位，1室，1枚胚珠",
         "果实类型": "坚果，椭圆形，具3-5刺或光滑",
-        "特殊特征": "无根植物，沉水生活；系统位置特殊，可能是真双子叶植物的姐妹群 真双子叶植物是被子植物中最大的分支，种子具2枚子叶，花粉为三沟型（tricolpate）或其衍生类型。包括毛茛目、山龙眼目、昆栏树目、黄杨目、五桠果目、虎耳草目、超蔷薇类和超菊类等。 真双子叶植物的基部群，多为草本或木质藤本。"
+        "特殊特征": "无根植物，沉水生活；系统位置特殊，可能是真双子叶植物的姐妹群"
       },
-      "searchText": "金鱼藻科 Ceratophyllaceae 金鱼藻类 金鱼藻目 Ceratophyllales 沉水草本，全株无根，漂浮或沉没于水中 单叶，轮生，1-2回叉状分歧，线形，全缘，无托叶 花单生叶腋，无柄 花小，单性，雌雄同株或异株，无花被；雄花：具10-20枚雄蕊，无花丝；雌花：心皮1枚，子房上位，1室，1枚胚珠 坚果，椭圆形，具3-5刺或光滑 无根植物，沉水生活；系统位置特殊，可能是真双子叶植物的姐妹群 真双子叶植物是被子植物中最大的分支，种子具2枚子叶，花粉为三沟型（tricolpate）或其衍生类型。包括毛茛目、山龙眼目、昆栏树目、黄杨目、五桠果目、虎耳草目、超蔷薇类和超菊类等。 真双子叶植物的基部群，多为草本或木质藤本。"
+      "searchText": "金鱼藻科 Ceratophyllaceae 金鱼藻类 金鱼藻目 Ceratophyllales 沉水草本，全株无根，漂浮或沉没于水中 单叶，轮生，1-2回叉状分歧，线形，全缘，无托叶 花单生叶腋，无柄 花小，单性，雌雄同株或异株，无花被；雄花：具10-20枚雄蕊，无花丝；雌花：心皮1枚，子房上位，1室，1枚胚珠 坚果，椭圆形，具3-5刺或光滑 无根植物，沉水生活；系统位置特殊，可能是真双子叶植物的姐妹群"
     },
     {
       "id": "family-048",
@@ -1407,7 +1417,7 @@ window.BOTANY_DATA = {
       "nameCn": "虎耳草科",
       "nameLatin": "Saxifragaceae",
       "section": "真双子叶植物",
-      "clade": "",
+      "clade": "超蔷薇类",
       "orderCn": "虎耳草目",
       "orderLatin": "Saxifragales",
       "traits": {
@@ -1418,7 +1428,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果或浆果",
         "特殊特征": "虎耳草Saxifraga为常见岩石园植物；落新妇Astilbe为观赏植物"
       },
-      "searchText": "虎耳草科 Saxifragaceae 真双子叶植物 虎耳草目 Saxifragales 多年生草本，稀灌木或小乔木 单叶，互生或对生，全缘或有齿，常基生；有托叶 花排成总状花序、圆锥花序或聚伞花序，稀单生 花两性，辐射对称；萼片5枚；花瓣5枚；雄蕊5-10枚；子房上位或半下位，2-5室 蒴果或浆果 虎耳草Saxifraga为常见岩石园植物；落新妇Astilbe为观赏植物"
+      "searchText": "虎耳草科 Saxifragaceae 真双子叶植物 超蔷薇类 虎耳草目 Saxifragales 多年生草本，稀灌木或小乔木 单叶，互生或对生，全缘或有齿，常基生；有托叶 花排成总状花序、圆锥花序或聚伞花序，稀单生 花两性，辐射对称；萼片5枚；花瓣5枚；雄蕊5-10枚；子房上位或半下位，2-5室 蒴果或浆果 虎耳草Saxifraga为常见岩石园植物；落新妇Astilbe为观赏植物"
     },
     {
       "id": "family-059",
@@ -1426,7 +1436,7 @@ window.BOTANY_DATA = {
       "nameCn": "景天科",
       "nameLatin": "Crassulaceae",
       "section": "真双子叶植物",
-      "clade": "",
+      "clade": "超蔷薇类",
       "orderCn": "虎耳草目",
       "orderLatin": "Saxifragales",
       "traits": {
@@ -1437,7 +1447,7 @@ window.BOTANY_DATA = {
         "果实类型": "蓇葖果",
         "特殊特征": "CAM光合途径（景天酸代谢），肉质叶储水；常见多肉植物：景天属Sedum、石莲花属Echeveria、落地生根Kalanchoe、青锁龙Crassula"
       },
-      "searchText": "景天科 Crassulaceae 真双子叶植物 虎耳草目 Saxifragales 多年生草本、亚灌木或灌木，常肉质 单叶，互生、对生或轮生，全缘，肉质肥厚（储水组织），常无柄或近无柄 聚伞花序、总状花序或圆锥花序，顶生 花两性，辐射对称；萼片4-5枚；花瓣4-5枚，离生或基部合生；雄蕊为花瓣的2倍（8-10枚），排成2轮；心皮4-5枚，离生或基部合生，子房上位 蓇葖果 CAM光合途径（景天酸代谢），肉质叶储水；常见多肉植物：景天属Sedum、石莲花属Echeveria、落地生根Kalanchoe、青锁龙Crassula"
+      "searchText": "景天科 Crassulaceae 真双子叶植物 超蔷薇类 虎耳草目 Saxifragales 多年生草本、亚灌木或灌木，常肉质 单叶，互生、对生或轮生，全缘，肉质肥厚（储水组织），常无柄或近无柄 聚伞花序、总状花序或圆锥花序，顶生 花两性，辐射对称；萼片4-5枚；花瓣4-5枚，离生或基部合生；雄蕊为花瓣的2倍（8-10枚），排成2轮；心皮4-5枚，离生或基部合生，子房上位 蓇葖果 CAM光合途径（景天酸代谢），肉质叶储水；常见多肉植物：景天属Sedum、石莲花属Echeveria、落地生根Kalanchoe、青锁龙Crassula"
     },
     {
       "id": "family-060",
@@ -1445,7 +1455,7 @@ window.BOTANY_DATA = {
       "nameCn": "芍药科",
       "nameLatin": "Paeoniaceae",
       "section": "真双子叶植物",
-      "clade": "",
+      "clade": "超蔷薇类",
       "orderCn": "虎耳草目",
       "orderLatin": "Saxifragales",
       "traits": {
@@ -1456,7 +1466,7 @@ window.BOTANY_DATA = {
         "果实类型": "蓇葖果",
         "特殊特征": "芍药Paeonia lactiflora和牡丹P. suffruticosa为中国十大名花；根入药（白芍、赤芍、牡丹皮）"
       },
-      "searchText": "芍药科 Paeoniaceae 真双子叶植物 虎耳草目 Saxifragales 多年生草本或亚灌木；根粗壮，常呈纺锤状块根 二回三出羽状复叶或三出复叶，互生；小叶全缘或分裂 花大型，美丽，单生枝顶或少数排成聚伞花序 花两性，辐射对称；萼片5枚，宿存；花瓣5-10枚；雄蕊多数；心皮2-5枚，离生，子房上位 蓇葖果 芍药Paeonia lactiflora和牡丹P. suffruticosa为中国十大名花；根入药（白芍、赤芍、牡丹皮）"
+      "searchText": "芍药科 Paeoniaceae 真双子叶植物 超蔷薇类 虎耳草目 Saxifragales 多年生草本或亚灌木；根粗壮，常呈纺锤状块根 二回三出羽状复叶或三出复叶，互生；小叶全缘或分裂 花大型，美丽，单生枝顶或少数排成聚伞花序 花两性，辐射对称；萼片5枚，宿存；花瓣5-10枚；雄蕊多数；心皮2-5枚，离生，子房上位 蓇葖果 芍药Paeonia lactiflora和牡丹P. suffruticosa为中国十大名花；根入药（白芍、赤芍、牡丹皮）"
     },
     {
       "id": "family-061",
@@ -1464,7 +1474,7 @@ window.BOTANY_DATA = {
       "nameCn": "金缕梅科",
       "nameLatin": "Hamamelidaceae",
       "section": "真双子叶植物",
-      "clade": "",
+      "clade": "超蔷薇类",
       "orderCn": "虎耳草目",
       "orderLatin": "Saxifragales",
       "traits": {
@@ -1475,7 +1485,7 @@ window.BOTANY_DATA = {
         "果实类型": "木质蒴果，室背开裂；种子具翅",
         "特殊特征": "枫香树Liquidambar formosana（树脂为苏合香）、檵木Loropetalum chinense（观赏，白花/红花）"
       },
-      "searchText": "金缕梅科 Hamamelidaceae 真双子叶植物 虎耳草目 Saxifragales 常绿或落叶乔木、灌木 单叶，互生，全缘或有齿，常具掌状脉或羽状脉；有托叶 头状花序、穗状花序或总状花序 花小，两性或单性；萼片4-5枚；花瓣4-5枚或缺；雄蕊4-10枚；子房下位或半下位，2室 木质蒴果，室背开裂；种子具翅 枫香树Liquidambar formosana（树脂为苏合香）、檵木Loropetalum chinense（观赏，白花/红花）"
+      "searchText": "金缕梅科 Hamamelidaceae 真双子叶植物 超蔷薇类 虎耳草目 Saxifragales 常绿或落叶乔木、灌木 单叶，互生，全缘或有齿，常具掌状脉或羽状脉；有托叶 头状花序、穗状花序或总状花序 花小，两性或单性；萼片4-5枚；花瓣4-5枚或缺；雄蕊4-10枚；子房下位或半下位，2室 木质蒴果，室背开裂；种子具翅 枫香树Liquidambar formosana（树脂为苏合香）、檵木Loropetalum chinense（观赏，白花/红花）"
     },
     {
       "id": "family-062",
@@ -1483,7 +1493,7 @@ window.BOTANY_DATA = {
       "nameCn": "茶藨子科",
       "nameLatin": "Grossulariaceae",
       "section": "真双子叶植物",
-      "clade": "",
+      "clade": "超蔷薇类",
       "orderCn": "虎耳草目",
       "orderLatin": "Saxifragales",
       "traits": {
@@ -1494,7 +1504,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果",
         "特殊特征": "茶藨子属Ribes（醋栗、黑加仑）果实可食"
       },
-      "searchText": "茶藨子科 Grossulariaceae 真双子叶植物 虎耳草目 Saxifragales 落叶灌木；常有刺 单叶，互生，掌状分裂，常3-5裂 总状花序或伞房花序，稀单生 花两性或单性；萼片5枚；花瓣5枚，小；雄蕊5枚；子房下位，1室 浆果 茶藨子属Ribes（醋栗、黑加仑）果实可食"
+      "searchText": "茶藨子科 Grossulariaceae 真双子叶植物 超蔷薇类 虎耳草目 Saxifragales 落叶灌木；常有刺 单叶，互生，掌状分裂，常3-5裂 总状花序或伞房花序，稀单生 花两性或单性；萼片5枚；花瓣5枚，小；雄蕊5枚；子房下位，1室 浆果 茶藨子属Ribes（醋栗、黑加仑）果实可食"
     },
     {
       "id": "family-063",
@@ -1502,7 +1512,7 @@ window.BOTANY_DATA = {
       "nameCn": "锁阳科",
       "nameLatin": "Cynomoriaceae",
       "section": "真双子叶植物",
-      "clade": "",
+      "clade": "超蔷薇类",
       "orderCn": "虎耳草目",
       "orderLatin": "Saxifragales",
       "traits": {
@@ -1511,9 +1521,9 @@ window.BOTANY_DATA = {
         "花序类型": "肉穗花序，顶生",
         "花部构造": "花小，单性，密集；雄蕊1枚；子房下位，1室",
         "果实类型": "坚果",
-        "特殊特征": "锁阳Cynomorium songaricum寄生植物，根茎入药（补肾阳） 超蔷薇类是核心真双子叶植物的一大分支，包括葡萄目、蒺藜目、豆目、蔷薇目、壳斗目、葫芦目、卫矛目、酢浆草目、金虎尾目、桃金娘目、牻牛儿苗目、缨子木目、腺椒树目、锦葵目、无患子目、十字花目和红珊藤目。"
+        "特殊特征": "锁阳Cynomorium songaricum寄生植物，根茎入药（补肾阳）"
       },
-      "searchText": "锁阳科 Cynomoriaceae 真双子叶植物 虎耳草目 Saxifragales 多年生肉质寄生草本，无叶绿素，全体暗红色或紫红色 叶退化为鳞片状 肉穗花序，顶生 花小，单性，密集；雄蕊1枚；子房下位，1室 坚果 锁阳Cynomorium songaricum寄生植物，根茎入药（补肾阳） 超蔷薇类是核心真双子叶植物的一大分支，包括葡萄目、蒺藜目、豆目、蔷薇目、壳斗目、葫芦目、卫矛目、酢浆草目、金虎尾目、桃金娘目、牻牛儿苗目、缨子木目、腺椒树目、锦葵目、无患子目、十字花目和红珊藤目。"
+      "searchText": "锁阳科 Cynomoriaceae 真双子叶植物 超蔷薇类 虎耳草目 Saxifragales 多年生肉质寄生草本，无叶绿素，全体暗红色或紫红色 叶退化为鳞片状 肉穗花序，顶生 花小，单性，密集；雄蕊1枚；子房下位，1室 坚果 锁阳Cynomorium songaricum寄生植物，根茎入药（补肾阳）"
     },
     {
       "id": "family-064",
@@ -2338,7 +2348,7 @@ window.BOTANY_DATA = {
       "nameCn": "石竹科",
       "nameLatin": "Caryophyllaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2349,7 +2359,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，顶端齿裂或瓣裂",
         "特殊特征": "节膨大、对生叶、特立中央胎座为识别特征；石竹Dianthus chinensis为观赏植物；繁缕Stellaria media为常见杂草"
       },
-      "searchText": "石竹科 Caryophyllaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 一年生或多年生草本，稀亚灌木；茎节常膨大（为识别特征） 单叶，对生，全缘，无托叶（稀具膜质托叶） 聚伞花序或花单生 花两性，辐射对称；萼片4-5枚，分离或合生，宿存；花瓣4-5枚，常具爪，顶端常齿裂或流苏状；雄蕊8-10枚（2轮）；子房上位，1室，特立中央胎座或基底胎座 蒴果，顶端齿裂或瓣裂 节膨大、对生叶、特立中央胎座为识别特征；石竹Dianthus chinensis为观赏植物；繁缕Stellaria media为常见杂草"
+      "searchText": "石竹科 Caryophyllaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 一年生或多年生草本，稀亚灌木；茎节常膨大（为识别特征） 单叶，对生，全缘，无托叶（稀具膜质托叶） 聚伞花序或花单生 花两性，辐射对称；萼片4-5枚，分离或合生，宿存；花瓣4-5枚，常具爪，顶端常齿裂或流苏状；雄蕊8-10枚（2轮）；子房上位，1室，特立中央胎座或基底胎座 蒴果，顶端齿裂或瓣裂 节膨大、对生叶、特立中央胎座为识别特征；石竹Dianthus chinensis为观赏植物；繁缕Stellaria media为常见杂草"
     },
     {
       "id": "family-108",
@@ -2357,7 +2367,7 @@ window.BOTANY_DATA = {
       "nameCn": "苋科",
       "nameLatin": "Amaranthaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2368,7 +2378,7 @@ window.BOTANY_DATA = {
         "果实类型": "胞果（果皮薄，与种皮分离），盖裂或不开裂",
         "特殊特征": "千日红Gomphrena globosa为观赏植物；苋Amaranthus tricolor（野菜）、甜菜Beta vulgaris（糖料）"
       },
-      "searchText": "苋科 Amaranthaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 一年生或多年生草本，稀灌木；常与藜科合并 单叶，互生或对生，全缘，无托叶 花小，排成穗状、头状或圆锥花序；常具苞片和2小苞片 花两性或单性；花被片3-5枚，干膜质，宿存；雄蕊常与花被片同数且对生；子房上位，1室，基底胎座 胞果（果皮薄，与种皮分离），盖裂或不开裂 千日红Gomphrena globosa为观赏植物；苋Amaranthus tricolor（野菜）、甜菜Beta vulgaris（糖料）"
+      "searchText": "苋科 Amaranthaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 一年生或多年生草本，稀灌木；常与藜科合并 单叶，互生或对生，全缘，无托叶 花小，排成穗状、头状或圆锥花序；常具苞片和2小苞片 花两性或单性；花被片3-5枚，干膜质，宿存；雄蕊常与花被片同数且对生；子房上位，1室，基底胎座 胞果（果皮薄，与种皮分离），盖裂或不开裂 千日红Gomphrena globosa为观赏植物；苋Amaranthus tricolor（野菜）、甜菜Beta vulgaris（糖料）"
     },
     {
       "id": "family-109",
@@ -2376,7 +2386,7 @@ window.BOTANY_DATA = {
       "nameCn": "仙人掌科",
       "nameLatin": "Cactaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2387,7 +2397,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果",
         "特殊特征": "茎肉质、叶退化为刺、刺座（areole，为仙人掌科特有结构）是识别特征；昙花Epiphyllum、蟹爪兰Schlumbergera为观赏植物"
       },
-      "searchText": "仙人掌科 Cactaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 多年生肉质植物，茎常变态为扁平、球形或柱形（贮水），叶退化或早落 叶常退化为刺（着生于刺座上），或小型肉质叶 花单生或簇生于刺座 花两性，辐射对称；花被片多数，螺旋排列，外层萼片状，内层花瓣状；雄蕊多数；子房下位，1室，侧膜胎座 浆果 茎肉质、叶退化为刺、刺座（areole，为仙人掌科特有结构）是识别特征；昙花Epiphyllum、蟹爪兰Schlumbergera为观赏植物"
+      "searchText": "仙人掌科 Cactaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 多年生肉质植物，茎常变态为扁平、球形或柱形（贮水），叶退化或早落 叶常退化为刺（着生于刺座上），或小型肉质叶 花单生或簇生于刺座 花两性，辐射对称；花被片多数，螺旋排列，外层萼片状，内层花瓣状；雄蕊多数；子房下位，1室，侧膜胎座 浆果 茎肉质、叶退化为刺、刺座（areole，为仙人掌科特有结构）是识别特征；昙花Epiphyllum、蟹爪兰Schlumbergera为观赏植物"
     },
     {
       "id": "family-110",
@@ -2395,7 +2405,7 @@ window.BOTANY_DATA = {
       "nameCn": "蓼科",
       "nameLatin": "Polygonaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2406,7 +2416,7 @@ window.BOTANY_DATA = {
         "果实类型": "瘦果，三棱形或双凸镜状，包藏于宿存花被内",
         "特殊特征": "托叶鞘为重要识别特征；何首乌Polygonum multiflorum、大黄Rheum palmatum为重要中药材；荞麦Fagopyrum esculentum为粮食作物"
       },
-      "searchText": "蓼科 Polygonaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 一年生或多年生草本，稀灌木或藤本 单叶，互生，全缘，稀分裂；托叶鞘状包茎（膜质鞘为识别特征） 穗状花序、总状花序或圆锥花序 花小，两性或单性；花被片3-6枚，花瓣状，宿存；雄蕊6-9枚；子房上位，1室，1枚胚珠，基生胎座 瘦果，三棱形或双凸镜状，包藏于宿存花被内 托叶鞘为重要识别特征；何首乌Polygonum multiflorum、大黄Rheum palmatum为重要中药材；荞麦Fagopyrum esculentum为粮食作物"
+      "searchText": "蓼科 Polygonaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 一年生或多年生草本，稀灌木或藤本 单叶，互生，全缘，稀分裂；托叶鞘状包茎（膜质鞘为识别特征） 穗状花序、总状花序或圆锥花序 花小，两性或单性；花被片3-6枚，花瓣状，宿存；雄蕊6-9枚；子房上位，1室，1枚胚珠，基生胎座 瘦果，三棱形或双凸镜状，包藏于宿存花被内 托叶鞘为重要识别特征；何首乌Polygonum multiflorum、大黄Rheum palmatum为重要中药材；荞麦Fagopyrum esculentum为粮食作物"
     },
     {
       "id": "family-111",
@@ -2414,7 +2424,7 @@ window.BOTANY_DATA = {
       "nameCn": "商陆科",
       "nameLatin": "Phytolaccaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2425,7 +2435,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果或蒴果",
         "特殊特征": "商陆Phytolacca acinosa根有毒但入药（逐水消肿）"
       },
-      "searchText": "商陆科 Phytolaccaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 多年生草本、灌木或乔木 单叶，互生，全缘，羽状脉；无托叶 总状花序或圆锥花序，顶生或腋生 花两性或单性；萼片4-5枚；花瓣缺；雄蕊4-5枚至多数；子房上位，心皮1至多数，离生或合生 浆果或蒴果 商陆Phytolacca acinosa根有毒但入药（逐水消肿）"
+      "searchText": "商陆科 Phytolaccaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 多年生草本、灌木或乔木 单叶，互生，全缘，羽状脉；无托叶 总状花序或圆锥花序，顶生或腋生 花两性或单性；萼片4-5枚；花瓣缺；雄蕊4-5枚至多数；子房上位，心皮1至多数，离生或合生 浆果或蒴果 商陆Phytolacca acinosa根有毒但入药（逐水消肿）"
     },
     {
       "id": "family-112",
@@ -2433,7 +2443,7 @@ window.BOTANY_DATA = {
       "nameCn": "紫茉莉科",
       "nameLatin": "Nyctaginaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2444,7 +2454,7 @@ window.BOTANY_DATA = {
         "果实类型": "瘦果",
         "特殊特征": "紫茉莉Mirabilis jalapa（晚饭花、胭脂花）傍晚开花，花色多变"
       },
-      "searchText": "紫茉莉科 Nyctaginaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 草本或灌木 单叶，对生，全缘，无托叶 聚伞花序，常具彩色总苞 花两性；花被合生成管状，顶端5裂；雄蕊1-5枚；子房上位，1室 瘦果 紫茉莉Mirabilis jalapa（晚饭花、胭脂花）傍晚开花，花色多变"
+      "searchText": "紫茉莉科 Nyctaginaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 草本或灌木 单叶，对生，全缘，无托叶 聚伞花序，常具彩色总苞 花两性；花被合生成管状，顶端5裂；雄蕊1-5枚；子房上位，1室 瘦果 紫茉莉Mirabilis jalapa（晚饭花、胭脂花）傍晚开花，花色多变"
     },
     {
       "id": "family-113",
@@ -2452,7 +2462,7 @@ window.BOTANY_DATA = {
       "nameCn": "番杏科",
       "nameLatin": "Aizoaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2463,7 +2473,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": "常见多肉植物：生石花Lithops（像小石子）、日中花Mesembryanthemum"
       },
-      "searchText": "番杏科 Aizoaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 多年生草本或亚灌木，常肉质 单叶，对生，常肉质肥厚 花单生或聚伞花序 花两性；萼片4-5枚；花瓣多数或缺；雄蕊多数；子房上位或下位 蒴果 常见多肉植物：生石花Lithops（像小石子）、日中花Mesembryanthemum"
+      "searchText": "番杏科 Aizoaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 多年生草本或亚灌木，常肉质 单叶，对生，常肉质肥厚 花单生或聚伞花序 花两性；萼片4-5枚；花瓣多数或缺；雄蕊多数；子房上位或下位 蒴果 常见多肉植物：生石花Lithops（像小石子）、日中花Mesembryanthemum"
     },
     {
       "id": "family-114",
@@ -2471,7 +2481,7 @@ window.BOTANY_DATA = {
       "nameCn": "马齿苋科",
       "nameLatin": "Portulacaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2482,7 +2492,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，盖裂或瓣裂",
         "特殊特征": "马齿苋Portulaca oleracea为常见野菜和杂草，全草入药"
       },
-      "searchText": "马齿苋科 Portulacaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 一年生或多年生草本，稀半灌木，常肉质 单叶，互生或对生，全缘，肉质 花单生或聚伞花序 花两性；萼片2枚；花瓣4-6枚；雄蕊8枚或多数；子房上位或半下位，1室 蒴果，盖裂或瓣裂 马齿苋Portulaca oleracea为常见野菜和杂草，全草入药"
+      "searchText": "马齿苋科 Portulacaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 一年生或多年生草本，稀半灌木，常肉质 单叶，互生或对生，全缘，肉质 花单生或聚伞花序 花两性；萼片2枚；花瓣4-6枚；雄蕊8枚或多数；子房上位或半下位，1室 蒴果，盖裂或瓣裂 马齿苋Portulaca oleracea为常见野菜和杂草，全草入药"
     },
     {
       "id": "family-115",
@@ -2490,7 +2500,7 @@ window.BOTANY_DATA = {
       "nameCn": "落葵科",
       "nameLatin": "Basellaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2501,7 +2511,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果",
         "特殊特征": "落葵Basella alba嫩叶可食"
       },
-      "searchText": "落葵科 Basellaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 草质藤本；肉质 单叶，互生，全缘，肉质 穗状花序或总状花序 花小，两性；花被片5枚；雄蕊5枚；子房上位，1室 浆果 落葵Basella alba嫩叶可食"
+      "searchText": "落葵科 Basellaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 草质藤本；肉质 单叶，互生，全缘，肉质 穗状花序或总状花序 花小，两性；花被片5枚；雄蕊5枚；子房上位，1室 浆果 落葵Basella alba嫩叶可食"
     },
     {
       "id": "family-116",
@@ -2509,7 +2519,7 @@ window.BOTANY_DATA = {
       "nameCn": "茅膏菜科",
       "nameLatin": "Droseraceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2520,7 +2530,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": "食虫植物；叶缘腺毛分泌粘液捕食昆虫；茅膏菜Drosera peltata入药"
       },
-      "searchText": "茅膏菜科 Droseraceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 多年生草本；食虫植物 叶基生，圆形或匙形，边缘具头状粘腺毛（捕虫用） 总状花序，花葶状 花两性；萼片5枚；花瓣5枚；雄蕊5枚；子房上位，1室，侧膜胎座或基底胎座 蒴果 食虫植物；叶缘腺毛分泌粘液捕食昆虫；茅膏菜Drosera peltata入药"
+      "searchText": "茅膏菜科 Droseraceae 真双子叶植物 超菊类 石竹目 Caryophyllales 多年生草本；食虫植物 叶基生，圆形或匙形，边缘具头状粘腺毛（捕虫用） 总状花序，花葶状 花两性；萼片5枚；花瓣5枚；雄蕊5枚；子房上位，1室，侧膜胎座或基底胎座 蒴果 食虫植物；叶缘腺毛分泌粘液捕食昆虫；茅膏菜Drosera peltata入药"
     },
     {
       "id": "family-117",
@@ -2528,7 +2538,7 @@ window.BOTANY_DATA = {
       "nameCn": "猪笼草科",
       "nameLatin": "Nepenthaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "石竹目",
       "orderLatin": "Caryophyllales",
       "traits": {
@@ -2539,7 +2549,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": "捕虫囊为特化叶结构，是著名食虫植物；猪笼草Nepenthes mirabilis"
       },
-      "searchText": "猪笼草科 Nepenthaceae 真双子叶植物 蔷薇类 石竹目 Caryophyllales 常绿亚灌木状草本，食虫植物 单叶，互生；叶片先端常延长成卷须，卷须顶端膨大形成捕虫囊（ pitcher，为识别特征） 总状花序，顶生 花小，单性异株；萼片4枚；花瓣缺；雄蕊4-24枚；子房上位，4室 蒴果 捕虫囊为特化叶结构，是著名食虫植物；猪笼草Nepenthes mirabilis"
+      "searchText": "猪笼草科 Nepenthaceae 真双子叶植物 超菊类 石竹目 Caryophyllales 常绿亚灌木状草本，食虫植物 单叶，互生；叶片先端常延长成卷须，卷须顶端膨大形成捕虫囊（ pitcher，为识别特征） 总状花序，顶生 花小，单性异株；萼片4枚；花瓣缺；雄蕊4-24枚；子房上位，4室 蒴果 捕虫囊为特化叶结构，是著名食虫植物；猪笼草Nepenthes mirabilis"
     },
     {
       "id": "family-118",
@@ -2547,7 +2557,7 @@ window.BOTANY_DATA = {
       "nameCn": "杜鹃花科",
       "nameLatin": "Ericaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2558,7 +2568,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果、浆果或核果",
         "特殊特征": "喜酸性土；杜鹃花Rhododendron simsii为中国十大名花；越橘Vaccinium vitis-idaea（蓝莓）、乌饭树V. bracteatum（南烛）"
       },
-      "searchText": "杜鹃花科 Ericaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 常绿或落叶灌木、乔木，稀草本；常喜酸性土壤 单叶，互生，稀对生或轮生，全缘，无托叶 花单生或排成总状花序、伞形花序、圆锥花序 花两性，辐射对称或两侧对称；萼片4-5裂，宿存；花冠合瓣，常钟形、漏斗形或壶形，4-5裂；雄蕊常为花冠裂片的2倍（8-10枚），花药顶孔开裂或短纵裂；子房上位或下位，2-5室 蒴果、浆果或核果 喜酸性土；杜鹃花Rhododendron simsii为中国十大名花；越橘Vaccinium vitis-idaea（蓝莓）、乌饭树V. bracteatum（南烛）"
+      "searchText": "杜鹃花科 Ericaceae 真双子叶植物 菊类 杜鹃花目 Ericales 常绿或落叶灌木、乔木，稀草本；常喜酸性土壤 单叶，互生，稀对生或轮生，全缘，无托叶 花单生或排成总状花序、伞形花序、圆锥花序 花两性，辐射对称或两侧对称；萼片4-5裂，宿存；花冠合瓣，常钟形、漏斗形或壶形，4-5裂；雄蕊常为花冠裂片的2倍（8-10枚），花药顶孔开裂或短纵裂；子房上位或下位，2-5室 蒴果、浆果或核果 喜酸性土；杜鹃花Rhododendron simsii为中国十大名花；越橘Vaccinium vitis-idaea（蓝莓）、乌饭树V. bracteatum（南烛）"
     },
     {
       "id": "family-119",
@@ -2566,7 +2576,7 @@ window.BOTANY_DATA = {
       "nameCn": "山茶科",
       "nameLatin": "Theaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2577,7 +2587,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果或核果",
         "特殊特征": "茶Camellia sinensis为世界三大饮料之一；油茶C. oleifera种子榨油（茶油）；山茶C. japonica为著名观赏植物"
       },
-      "searchText": "山茶科 Theaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 常绿乔木或灌木 单叶，互生，革质，全缘或有齿，羽状脉 花单生或簇生，稀排成花序 花两性，辐射对称；萼片5-7枚，宿存；花瓣5-12枚，基部稍连生；雄蕊多数，排成数轮，花丝基部合生；子房上位，2-5室 蒴果或核果 茶Camellia sinensis为世界三大饮料之一；油茶C. oleifera种子榨油（茶油）；山茶C. japonica为著名观赏植物"
+      "searchText": "山茶科 Theaceae 真双子叶植物 菊类 杜鹃花目 Ericales 常绿乔木或灌木 单叶，互生，革质，全缘或有齿，羽状脉 花单生或簇生，稀排成花序 花两性，辐射对称；萼片5-7枚，宿存；花瓣5-12枚，基部稍连生；雄蕊多数，排成数轮，花丝基部合生；子房上位，2-5室 蒴果或核果 茶Camellia sinensis为世界三大饮料之一；油茶C. oleifera种子榨油（茶油）；山茶C. japonica为著名观赏植物"
     },
     {
       "id": "family-120",
@@ -2585,7 +2595,7 @@ window.BOTANY_DATA = {
       "nameCn": "报春花科",
       "nameLatin": "Primulaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2596,7 +2606,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，齿裂或瓣裂",
         "特殊特征": "过路黄Lysimachia christinae（金钱草）入药；仙客来Cyclamen、报春花Primula malacoides为观赏植物"
       },
-      "searchText": "报春花科 Primulaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 一年生或多年生草本，稀亚灌木 单叶，全缘或有齿，基生或互生、对生、轮生；无托叶 花单生或排成伞形花序、总状花序、穗状花序（常生于花葶顶端） 花两性，辐射对称；花萼5裂，宿存；花冠合瓣，5裂；雄蕊5枚，与花冠裂片对生；子房上位，1室，特立中央胎座 蒴果，齿裂或瓣裂 过路黄Lysimachia christinae（金钱草）入药；仙客来Cyclamen、报春花Primula malacoides为观赏植物"
+      "searchText": "报春花科 Primulaceae 真双子叶植物 菊类 杜鹃花目 Ericales 一年生或多年生草本，稀亚灌木 单叶，全缘或有齿，基生或互生、对生、轮生；无托叶 花单生或排成伞形花序、总状花序、穗状花序（常生于花葶顶端） 花两性，辐射对称；花萼5裂，宿存；花冠合瓣，5裂；雄蕊5枚，与花冠裂片对生；子房上位，1室，特立中央胎座 蒴果，齿裂或瓣裂 过路黄Lysimachia christinae（金钱草）入药；仙客来Cyclamen、报春花Primula malacoides为观赏植物"
     },
     {
       "id": "family-121",
@@ -2604,7 +2614,7 @@ window.BOTANY_DATA = {
       "nameCn": "猕猴桃科",
       "nameLatin": "Actinidiaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2615,7 +2625,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果或蒴果",
         "特殊特征": "猕猴桃Actinidia chinensis（奇异果）为重要水果，原产中国"
       },
-      "searchText": "猕猴桃科 Actinidiaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 落叶或常绿木质藤本 单叶，互生，有锯齿，羽状脉 聚伞花序或花单生 花两性、单性异株或杂性；萼片5枚；花瓣5枚；雄蕊多数；子房上位，多室 浆果或蒴果 猕猴桃Actinidia chinensis（奇异果）为重要水果，原产中国"
+      "searchText": "猕猴桃科 Actinidiaceae 真双子叶植物 菊类 杜鹃花目 Ericales 落叶或常绿木质藤本 单叶，互生，有锯齿，羽状脉 聚伞花序或花单生 花两性、单性异株或杂性；萼片5枚；花瓣5枚；雄蕊多数；子房上位，多室 浆果或蒴果 猕猴桃Actinidia chinensis（奇异果）为重要水果，原产中国"
     },
     {
       "id": "family-122",
@@ -2623,7 +2633,7 @@ window.BOTANY_DATA = {
       "nameCn": "山矾科",
       "nameLatin": "Symplocaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2634,7 +2644,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果",
         "特殊特征": ""
       },
-      "searchText": "山矾科 Symplocaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 落叶或常绿乔木或灌木 单叶，互生，常全缘，无托叶 穗状花序、总状花序或圆锥花序 花两性，稀单性；萼片5枚，合生；花瓣5枚；雄蕊多数；子房下位，2-5室 核果"
+      "searchText": "山矾科 Symplocaceae 真双子叶植物 菊类 杜鹃花目 Ericales 落叶或常绿乔木或灌木 单叶，互生，常全缘，无托叶 穗状花序、总状花序或圆锥花序 花两性，稀单性；萼片5枚，合生；花瓣5枚；雄蕊多数；子房下位，2-5室 核果"
     },
     {
       "id": "family-123",
@@ -2642,7 +2652,7 @@ window.BOTANY_DATA = {
       "nameCn": "安息香科",
       "nameLatin": "Styracaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2653,7 +2663,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果或蒴果",
         "特殊特征": "安息香Styrax benzoin树脂为香料和药用"
       },
-      "searchText": "安息香科 Styracaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 落叶或常绿乔木或灌木；常被星状毛 单叶，互生，全缘或有齿，无托叶 总状花序或圆锥花序 花两性；萼片5枚，合生；花瓣5枚，合生；雄蕊10枚；子房上位或半下位，3-5室 核果或蒴果 安息香Styrax benzoin树脂为香料和药用"
+      "searchText": "安息香科 Styracaceae 真双子叶植物 菊类 杜鹃花目 Ericales 落叶或常绿乔木或灌木；常被星状毛 单叶，互生，全缘或有齿，无托叶 总状花序或圆锥花序 花两性；萼片5枚，合生；花瓣5枚，合生；雄蕊10枚；子房上位或半下位，3-5室 核果或蒴果 安息香Styrax benzoin树脂为香料和药用"
     },
     {
       "id": "family-124",
@@ -2661,7 +2671,7 @@ window.BOTANY_DATA = {
       "nameCn": "山榄科",
       "nameLatin": "Sapotaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2672,7 +2682,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果或核果",
         "特殊特征": "人心果Manilkara zapota果实可食"
       },
-      "searchText": "山榄科 Sapotaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 常绿乔木或灌木；常具乳汁 单叶，互生，革质，全缘 花簇生或排成聚伞花序 花两性；萼片4-8枚；花瓣4-8枚；雄蕊与花瓣同数或多数；子房上位，多室 浆果或核果 人心果Manilkara zapota果实可食"
+      "searchText": "山榄科 Sapotaceae 真双子叶植物 菊类 杜鹃花目 Ericales 常绿乔木或灌木；常具乳汁 单叶，互生，革质，全缘 花簇生或排成聚伞花序 花两性；萼片4-8枚；花瓣4-8枚；雄蕊与花瓣同数或多数；子房上位，多室 浆果或核果 人心果Manilkara zapota果实可食"
     },
     {
       "id": "family-125",
@@ -2680,7 +2690,7 @@ window.BOTANY_DATA = {
       "nameCn": "柿科",
       "nameLatin": "Ebenaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2691,7 +2701,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果",
         "特殊特征": "柿Diospyros kaki为中国特产水果；君迁子（黑枣）D. lotus；乌木D. ebenum为名贵木材"
       },
-      "searchText": "柿科 Ebenaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 落叶或常绿乔木或灌木 单叶，互生，全缘，羽状脉 聚伞花序或花单生，腋生 花单性异株或杂性；萼片3-7枚，宿存；花冠3-7裂；雄蕊与花冠裂片同数或2-3倍；子房上位，2-16室 浆果 柿Diospyros kaki为中国特产水果；君迁子（黑枣）D. lotus；乌木D. ebenum为名贵木材"
+      "searchText": "柿科 Ebenaceae 真双子叶植物 菊类 杜鹃花目 Ericales 落叶或常绿乔木或灌木 单叶，互生，全缘，羽状脉 聚伞花序或花单生，腋生 花单性异株或杂性；萼片3-7枚，宿存；花冠3-7裂；雄蕊与花冠裂片同数或2-3倍；子房上位，2-16室 浆果 柿Diospyros kaki为中国特产水果；君迁子（黑枣）D. lotus；乌木D. ebenum为名贵木材"
     },
     {
       "id": "family-126",
@@ -2699,7 +2709,7 @@ window.BOTANY_DATA = {
       "nameCn": "瓶子草科",
       "nameLatin": "Sarraceniaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "杜鹃花目",
       "orderLatin": "Ericales",
       "traits": {
@@ -2710,7 +2720,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": "叶特化为瓶状捕虫器为识别特征；瓶子草Sarracenia为著名食虫植物"
       },
-      "searchText": "瓶子草科 Sarraceniaceae 真双子叶植物 蔷薇类 杜鹃花目 Ericales 多年生草本，食虫植物 叶变态为瓶状或管状捕虫器（ pitcher），直立或匍匐，具盖 花单生，大型 花两性；萼片5枚；花瓣5枚；雄蕊多数；子房上位，3-5室 蒴果 叶特化为瓶状捕虫器为识别特征；瓶子草Sarracenia为著名食虫植物"
+      "searchText": "瓶子草科 Sarraceniaceae 真双子叶植物 菊类 杜鹃花目 Ericales 多年生草本，食虫植物 叶变态为瓶状或管状捕虫器（ pitcher），直立或匍匐，具盖 花单生，大型 花两性；萼片5枚；花瓣5枚；雄蕊多数；子房上位，3-5室 蒴果 叶特化为瓶状捕虫器为识别特征；瓶子草Sarracenia为著名食虫植物"
     },
     {
       "id": "family-127",
@@ -2718,7 +2728,7 @@ window.BOTANY_DATA = {
       "nameCn": "山茱萸科",
       "nameLatin": "Cornaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "山茱萸目",
       "orderLatin": "Cornales",
       "traits": {
@@ -2729,7 +2739,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果或浆果",
         "特殊特征": "山茱萸Cornus officinalis果实入药（山萸肉，为六味地黄丸成分）；红瑞木C. alba茎干冬季红色，为观赏灌木"
       },
-      "searchText": "山茱萸科 Cornaceae 真双子叶植物 蔷薇类 山茱萸目 Cornales 落叶或常绿乔木、灌木，稀草本 单叶，对生或互生，全缘，羽状脉 聚伞花序、伞形花序或头状花序，顶生 花两性或单性；萼片4-5枚；花瓣4-5枚；雄蕊4-5枚；子房下位，2室 核果或浆果 山茱萸Cornus officinalis果实入药（山萸肉，为六味地黄丸成分）；红瑞木C. alba茎干冬季红色，为观赏灌木"
+      "searchText": "山茱萸科 Cornaceae 真双子叶植物 菊类 山茱萸目 Cornales 落叶或常绿乔木、灌木，稀草本 单叶，对生或互生，全缘，羽状脉 聚伞花序、伞形花序或头状花序，顶生 花两性或单性；萼片4-5枚；花瓣4-5枚；雄蕊4-5枚；子房下位，2室 核果或浆果 山茱萸Cornus officinalis果实入药（山萸肉，为六味地黄丸成分）；红瑞木C. alba茎干冬季红色，为观赏灌木"
     },
     {
       "id": "family-128",
@@ -2737,7 +2747,7 @@ window.BOTANY_DATA = {
       "nameCn": "绣球科",
       "nameLatin": "Hydrangeaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "山茱萸目",
       "orderLatin": "Cornales",
       "traits": {
@@ -2748,7 +2758,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": "绣球Hydrangea macrophylla花序周边具大型不孕花（装饰花），花色可随土壤酸碱度变化（酸蓝碱红）"
       },
-      "searchText": "绣球科 Hydrangeaceae 真双子叶植物 蔷薇类 山茱萸目 Cornales 灌木或木质藤本，稀草本 单叶，对生，稀互生，全缘或有齿 聚伞花序、圆锥花序或伞房花序 花两性或单性；萼片4-5枚；花瓣4-5枚；雄蕊8-10枚或多数；子房下位或半下位，2-5室 蒴果 绣球Hydrangea macrophylla花序周边具大型不孕花（装饰花），花色可随土壤酸碱度变化（酸蓝碱红）"
+      "searchText": "绣球科 Hydrangeaceae 真双子叶植物 菊类 山茱萸目 Cornales 灌木或木质藤本，稀草本 单叶，对生，稀互生，全缘或有齿 聚伞花序、圆锥花序或伞房花序 花两性或单性；萼片4-5枚；花瓣4-5枚；雄蕊8-10枚或多数；子房下位或半下位，2-5室 蒴果 绣球Hydrangea macrophylla花序周边具大型不孕花（装饰花），花色可随土壤酸碱度变化（酸蓝碱红）"
     },
     {
       "id": "family-129",
@@ -2756,7 +2766,7 @@ window.BOTANY_DATA = {
       "nameCn": "刺莲花科",
       "nameLatin": "Loasaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "山茱萸目",
       "orderLatin": "Cornales",
       "traits": {
@@ -2767,7 +2777,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": ""
       },
-      "searchText": "刺莲花科 Loasaceae 真双子叶植物 蔷薇类 山茱萸目 Cornales 一年生或多年生草本 单叶，互生或对生，常分裂或有齿 花单生或排成聚伞花序 花两性；萼片5枚；花瓣5枚；雄蕊多数；子房下位，1室 蒴果"
+      "searchText": "刺莲花科 Loasaceae 真双子叶植物 菊类 山茱萸目 Cornales 一年生或多年生草本 单叶，互生或对生，常分裂或有齿 花单生或排成聚伞花序 花两性；萼片5枚；花瓣5枚；雄蕊多数；子房下位，1室 蒴果"
     },
     {
       "id": "family-130",
@@ -2775,7 +2785,7 @@ window.BOTANY_DATA = {
       "nameCn": "檀香科",
       "nameLatin": "Santalaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "檀香目",
       "orderLatin": "Santalales",
       "traits": {
@@ -2786,7 +2796,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果或坚果",
         "特殊特征": "檀香Santalum album心材为名贵香料和药材"
       },
-      "searchText": "檀香科 Santalaceae 真双子叶植物 蔷薇类 檀香目 Santalales 常绿或落叶乔木、灌木或草本，多为半寄生植物（根寄生于其他植物根上） 单叶，互生或对生，全缘 花小，排成聚伞花序、穗状花序或簇生 花两性或单性；花被合生成管状或钟状，3-6裂；雄蕊与花被裂片同数且对生；子房下位或半下位，1-4室 核果或坚果 檀香Santalum album心材为名贵香料和药材"
+      "searchText": "檀香科 Santalaceae 真双子叶植物 超菊类 檀香目 Santalales 常绿或落叶乔木、灌木或草本，多为半寄生植物（根寄生于其他植物根上） 单叶，互生或对生，全缘 花小，排成聚伞花序、穗状花序或簇生 花两性或单性；花被合生成管状或钟状，3-6裂；雄蕊与花被裂片同数且对生；子房下位或半下位，1-4室 核果或坚果 檀香Santalum album心材为名贵香料和药材"
     },
     {
       "id": "family-131",
@@ -2794,7 +2804,7 @@ window.BOTANY_DATA = {
       "nameCn": "桑寄生科",
       "nameLatin": "Loranthaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "超菊类",
       "orderCn": "檀香目",
       "orderLatin": "Santalales",
       "traits": {
@@ -2805,7 +2815,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果，常具粘性果皮",
         "特殊特征": "半寄生植物；桑寄生Taxillus chinensis和槲寄生Viscum coloratum入药"
       },
-      "searchText": "桑寄生科 Loranthaceae 真双子叶植物 蔷薇类 檀香目 Santalales 常绿半寄生灌木，枝寄生（寄生于其他植物枝干上） 单叶，对生，全缘，革质，常具直出平行脉 聚伞花序、穗状花序或簇生，腋生 花两性或单性；萼片4-6枚；花瓣4-6枚或缺；雄蕊与花瓣同数且对生；子房下位，1室 浆果，常具粘性果皮 半寄生植物；桑寄生Taxillus chinensis和槲寄生Viscum coloratum入药"
+      "searchText": "桑寄生科 Loranthaceae 真双子叶植物 超菊类 檀香目 Santalales 常绿半寄生灌木，枝寄生（寄生于其他植物枝干上） 单叶，对生，全缘，革质，常具直出平行脉 聚伞花序、穗状花序或簇生，腋生 花两性或单性；萼片4-6枚；花瓣4-6枚或缺；雄蕊与花瓣同数且对生；子房下位，1室 浆果，常具粘性果皮 半寄生植物；桑寄生Taxillus chinensis和槲寄生Viscum coloratum入药"
     },
     {
       "id": "family-132",
@@ -2813,7 +2823,7 @@ window.BOTANY_DATA = {
       "nameCn": "冬青科",
       "nameLatin": "Aquifoliaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "冬青目",
       "orderLatin": "Aquifoliales",
       "traits": {
@@ -2824,7 +2834,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果，球形，成熟时红色或黑色",
         "特殊特征": "冬青Ilex chinensis（枸骨、猫儿刺）叶有刺齿，为著名观果植物；四季常青"
       },
-      "searchText": "冬青科 Aquifoliaceae 真双子叶植物 蔷薇类 冬青目 Aquifoliales 常绿或落叶乔木或灌木 单叶，互生，全缘或有锯齿或刺状齿，稀掌状分裂 聚伞花序或伞形花序，腋生 花小，单性异株，稀杂性；萼片4枚，宿存；花瓣4枚，分离或基部合生；雄蕊4枚；子房上位，3-多室 核果，球形，成熟时红色或黑色 冬青Ilex chinensis（枸骨、猫儿刺）叶有刺齿，为著名观果植物；四季常青"
+      "searchText": "冬青科 Aquifoliaceae 真双子叶植物 菊类 冬青目 Aquifoliales 常绿或落叶乔木或灌木 单叶，互生，全缘或有锯齿或刺状齿，稀掌状分裂 聚伞花序或伞形花序，腋生 花小，单性异株，稀杂性；萼片4枚，宿存；花瓣4枚，分离或基部合生；雄蕊4枚；子房上位，3-多室 核果，球形，成熟时红色或黑色 冬青Ilex chinensis（枸骨、猫儿刺）叶有刺齿，为著名观果植物；四季常青"
     },
     {
       "id": "family-133",
@@ -2832,7 +2842,7 @@ window.BOTANY_DATA = {
       "nameCn": "菊科",
       "nameLatin": "Asteraceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "菊目",
       "orderLatin": "Asterales",
       "traits": {
@@ -2843,7 +2853,7 @@ window.BOTANY_DATA = {
         "果实类型": "连萼瘦果（cypsela），常具冠毛",
         "特殊特征": "被子植物第一大科（约32000种）；向日葵Helianthus annuus、菊Chrysanthemum morifolium（中国十大名花）、蒲公英Taraxacum mongolicum、苍耳Xanthium sibiricum等"
       },
-      "searchText": "菊科 Asteraceae 真双子叶植物 蔷薇类 菊目 Asterales 一年生或多年生草本，稀灌木；常含挥发油、乳汁或树脂 单叶，互生、对生或轮生，全缘或有齿，稀分裂；无托叶 头状花序（ capitulum），为菊科标志性特征；花序外由总苞包围；小花着生于扁平或隆起的花托上 小花两性或单性（舌状花、筒状花）；萼片变态为冠毛（鳞片状、刺状或毛状）；花冠合瓣，5裂；聚药雄蕊（花药合生成管状，为识别特征）；子房下位，1室，1枚胚珠，基底胎座 连萼瘦果（cypsela），常具冠毛 被子植物第一大科（约32000种）；向日葵Helianthus annuus、菊Chrysanthemum morifolium（中国十大名花）、蒲公英Taraxacum mongolicum、苍耳Xanthium sibiricum等"
+      "searchText": "菊科 Asteraceae 真双子叶植物 菊类 菊目 Asterales 一年生或多年生草本，稀灌木；常含挥发油、乳汁或树脂 单叶，互生、对生或轮生，全缘或有齿，稀分裂；无托叶 头状花序（ capitulum），为菊科标志性特征；花序外由总苞包围；小花着生于扁平或隆起的花托上 小花两性或单性（舌状花、筒状花）；萼片变态为冠毛（鳞片状、刺状或毛状）；花冠合瓣，5裂；聚药雄蕊（花药合生成管状，为识别特征）；子房下位，1室，1枚胚珠，基底胎座 连萼瘦果（cypsela），常具冠毛 被子植物第一大科（约32000种）；向日葵Helianthus annuus、菊Chrysanthemum morifolium（中国十大名花）、蒲公英Taraxacum mongolicum、苍耳Xanthium sibiricum等"
     },
     {
       "id": "family-134",
@@ -2851,7 +2861,7 @@ window.BOTANY_DATA = {
       "nameCn": "桔梗科",
       "nameLatin": "Campanulaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "菊目",
       "orderLatin": "Asterales",
       "traits": {
@@ -2862,7 +2872,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，稀浆果",
         "特殊特征": "党参Codonopsis pilosula、桔梗Platycodon grandiflorus根入药；沙参Adenophora为常见中药材"
       },
-      "searchText": "桔梗科 Campanulaceae 真双子叶植物 蔷薇类 菊目 Asterales 一年生或多年生草本，稀灌木；常具乳汁 单叶，互生，稀对生或轮生，全缘或有齿；无托叶 花单生或排成聚伞花序、圆锥花序 花两性，辐射对称或两侧对称；萼片5枚；花冠合瓣，常钟形（故名桔梗科），5裂；雄蕊5枚；子房下位或半下位，2-5室 蒴果，稀浆果 党参Codonopsis pilosula、桔梗Platycodon grandiflorus根入药；沙参Adenophora为常见中药材"
+      "searchText": "桔梗科 Campanulaceae 真双子叶植物 菊类 菊目 Asterales 一年生或多年生草本，稀灌木；常具乳汁 单叶，互生，稀对生或轮生，全缘或有齿；无托叶 花单生或排成聚伞花序、圆锥花序 花两性，辐射对称或两侧对称；萼片5枚；花冠合瓣，常钟形（故名桔梗科），5裂；雄蕊5枚；子房下位或半下位，2-5室 蒴果，稀浆果 党参Codonopsis pilosula、桔梗Platycodon grandiflorus根入药；沙参Adenophora为常见中药材"
     },
     {
       "id": "family-135",
@@ -2870,7 +2880,7 @@ window.BOTANY_DATA = {
       "nameCn": "忍冬科",
       "nameLatin": "Caprifoliaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "川续断目",
       "orderLatin": "Dipsacales",
       "traits": {
@@ -2881,7 +2891,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果、核果、蒴果或瘦果",
         "特殊特征": "忍冬Lonicera japonica（金银花）为重要清热解毒药；接骨木Sambucus williamsii；锦带花Weigela florida为观赏植物"
       },
-      "searchText": "忍冬科 Caprifoliaceae 真双子叶植物 蔷薇类 川续断目 Dipsacales 落叶或常绿灌木，稀草本或小乔木 单叶，对生，稀轮生，全缘或有齿；无托叶 聚伞花序排成伞房状、圆锥状或头状，稀花单生 花两性，辐射对称或两侧对称；萼5裂；花冠合瓣，5裂，常唇形或钟形；雄蕊5枚；子房下位，2-5室 浆果、核果、蒴果或瘦果 忍冬Lonicera japonica（金银花）为重要清热解毒药；接骨木Sambucus williamsii；锦带花Weigela florida为观赏植物"
+      "searchText": "忍冬科 Caprifoliaceae 真双子叶植物 菊类 川续断目 Dipsacales 落叶或常绿灌木，稀草本或小乔木 单叶，对生，稀轮生，全缘或有齿；无托叶 聚伞花序排成伞房状、圆锥状或头状，稀花单生 花两性，辐射对称或两侧对称；萼5裂；花冠合瓣，5裂，常唇形或钟形；雄蕊5枚；子房下位，2-5室 浆果、核果、蒴果或瘦果 忍冬Lonicera japonica（金银花）为重要清热解毒药；接骨木Sambucus williamsii；锦带花Weigela florida为观赏植物"
     },
     {
       "id": "family-136",
@@ -2889,7 +2899,7 @@ window.BOTANY_DATA = {
       "nameCn": "五福花科",
       "nameLatin": "Adoxaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "川续断目",
       "orderLatin": "Dipsacales",
       "traits": {
@@ -2900,7 +2910,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果或浆果",
         "特殊特征": "荚蒾属Viburnum（琼花V. macrocephalum f. keteleeri）为著名观赏植物"
       },
-      "searchText": "五福花科 Adoxaceae 真双子叶植物 蔷薇类 川续断目 Dipsacales 灌木或草本 单叶或复叶，对生 聚伞花序 花小，两性；萼片小；花冠辐状或钟状；雄蕊5枚；子房下位 核果或浆果 荚蒾属Viburnum（琼花V. macrocephalum f. keteleeri）为著名观赏植物"
+      "searchText": "五福花科 Adoxaceae 真双子叶植物 菊类 川续断目 Dipsacales 灌木或草本 单叶或复叶，对生 聚伞花序 花小，两性；萼片小；花冠辐状或钟状；雄蕊5枚；子房下位 核果或浆果 荚蒾属Viburnum（琼花V. macrocephalum f. keteleeri）为著名观赏植物"
     },
     {
       "id": "family-137",
@@ -2908,7 +2918,7 @@ window.BOTANY_DATA = {
       "nameCn": "伞形科",
       "nameLatin": "Apiaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "伞形目",
       "orderLatin": "Apiales",
       "traits": {
@@ -2919,7 +2929,7 @@ window.BOTANY_DATA = {
         "果实类型": "双悬果（分果），成熟时2分果悬于果柄顶端（为识别特征）；分果具5条主棱，棱间有油管",
         "特殊特征": "叶鞘包茎、复伞形花序、双悬果为三大识别特征；胡萝卜Daucus carota、芹菜Apium graveolens、香菜Coriandrum sativum、茴香Foeniculum vulgare为重要蔬菜；当归Angelica sinensis、川芎Ligusticum chuanxiong、柴胡Bupleurum为重要中药材"
       },
-      "searchText": "伞形科 Apiaceae 真双子叶植物 蔷薇类 伞形目 Apiales 一年生至多年生草本，稀灌木；常具芳香气味；茎常中空 单叶或复叶（多为1-4回羽状分裂或三出式羽状分裂），互生，叶柄基部扩大成鞘状包茎（为识别特征） 复伞形花序（为科名由来和识别特征）；花序下常有总苞，小伞形花序下有小总苞 花小，两性或杂性；萼齿5枚或不明显；花瓣5枚；雄蕊5枚；子房下位，2室，每室1枚胚珠，花柱2枚 双悬果（分果），成熟时2分果悬于果柄顶端（为识别特征）；分果具5条主棱，棱间有油管 叶鞘包茎、复伞形花序、双悬果为三大识别特征；胡萝卜Daucus carota、芹菜Apium graveolens、香菜Coriandrum sativum、茴香Foeniculum vulgare为重要蔬菜；当归Angelica sinensis、川芎Ligusticum chuanxiong、柴胡Bupleurum为重要中药材"
+      "searchText": "伞形科 Apiaceae 真双子叶植物 菊类 伞形目 Apiales 一年生至多年生草本，稀灌木；常具芳香气味；茎常中空 单叶或复叶（多为1-4回羽状分裂或三出式羽状分裂），互生，叶柄基部扩大成鞘状包茎（为识别特征） 复伞形花序（为科名由来和识别特征）；花序下常有总苞，小伞形花序下有小总苞 花小，两性或杂性；萼齿5枚或不明显；花瓣5枚；雄蕊5枚；子房下位，2室，每室1枚胚珠，花柱2枚 双悬果（分果），成熟时2分果悬于果柄顶端（为识别特征）；分果具5条主棱，棱间有油管 叶鞘包茎、复伞形花序、双悬果为三大识别特征；胡萝卜Daucus carota、芹菜Apium graveolens、香菜Coriandrum sativum、茴香Foeniculum vulgare为重要蔬菜；当归Angelica sinensis、川芎Ligusticum chuanxiong、柴胡Bupleurum为重要中药材"
     },
     {
       "id": "family-138",
@@ -2927,7 +2937,7 @@ window.BOTANY_DATA = {
       "nameCn": "五加科",
       "nameLatin": "Araliaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "伞形目",
       "orderLatin": "Apiales",
       "traits": {
@@ -2938,7 +2948,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果或核果",
         "特殊特征": "人参Panax ginseng、三七P. notoginseng为名贵中药材；刺五加Acanthopanax senticosus、通脱木Tetrapanax papyriferus"
       },
-      "searchText": "五加科 Araliaceae 真双子叶植物 蔷薇类 伞形目 Apiales 常绿或落叶乔木、灌木或藤本，稀多年生草本 单叶或复叶（掌状复叶或羽状复叶），互生；叶柄基部常扩大成鞘 伞形花序常组成总状或圆锥状复花序 花两性或杂性，稀单性；萼5裂；花瓣5-10枚；雄蕊与花瓣同数；子房下位，2-15室 浆果或核果 人参Panax ginseng、三七P. notoginseng为名贵中药材；刺五加Acanthopanax senticosus、通脱木Tetrapanax papyriferus"
+      "searchText": "五加科 Araliaceae 真双子叶植物 菊类 伞形目 Apiales 常绿或落叶乔木、灌木或藤本，稀多年生草本 单叶或复叶（掌状复叶或羽状复叶），互生；叶柄基部常扩大成鞘 伞形花序常组成总状或圆锥状复花序 花两性或杂性，稀单性；萼5裂；花瓣5-10枚；雄蕊与花瓣同数；子房下位，2-15室 浆果或核果 人参Panax ginseng、三七P. notoginseng为名贵中药材；刺五加Acanthopanax senticosus、通脱木Tetrapanax papyriferus"
     },
     {
       "id": "family-139",
@@ -2946,7 +2956,7 @@ window.BOTANY_DATA = {
       "nameCn": "海桐科",
       "nameLatin": "Pittosporaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "伞形目",
       "orderLatin": "Apiales",
       "traits": {
@@ -2957,7 +2967,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果或浆果",
         "特殊特征": "海桐Pittosporum tobira为常见观赏灌木"
       },
-      "searchText": "海桐科 Pittosporaceae 真双子叶植物 蔷薇类 伞形目 Apiales 常绿乔木或灌木 单叶，互生或轮生，全缘，革质 聚伞花序或伞房花序 花两性；萼片5枚；花瓣5枚；雄蕊5枚；子房上位 蒴果或浆果 海桐Pittosporum tobira为常见观赏灌木"
+      "searchText": "海桐科 Pittosporaceae 真双子叶植物 菊类 伞形目 Apiales 常绿乔木或灌木 单叶，互生或轮生，全缘，革质 聚伞花序或伞房花序 花两性；萼片5枚；花瓣5枚；雄蕊5枚；子房上位 蒴果或浆果 海桐Pittosporum tobira为常见观赏灌木"
     },
     {
       "id": "family-140",
@@ -2965,7 +2975,7 @@ window.BOTANY_DATA = {
       "nameCn": "木樨科",
       "nameLatin": "Oleaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -2976,7 +2986,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果、蒴果、浆果或翅果",
         "特殊特征": "雄蕊常2枚为识别特征；女贞Ligustrum lucidum、白蜡树Fraxinus chinensis为行道树；茉莉花Jasminum sambac（芳香花卉）、连翘Forsythia suspensa（药用）、油橄榄Olea europaea（油料）"
       },
-      "searchText": "木樨科 Oleaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 常绿或落叶乔木、灌木，稀藤本 单叶或复叶（羽状复叶、三出复叶），对生，稀互生；无托叶 聚伞花序、圆锥花序或簇生 花两性，辐射对称或两侧对称；花萼4裂或4齿；花冠合瓣，4裂（稀6-16裂）；雄蕊2枚（着生于花冠筒上），稀4枚；子房上位，2室 核果、蒴果、浆果或翅果 雄蕊常2枚为识别特征；女贞Ligustrum lucidum、白蜡树Fraxinus chinensis为行道树；茉莉花Jasminum sambac（芳香花卉）、连翘Forsythia suspensa（药用）、油橄榄Olea europaea（油料）"
+      "searchText": "木樨科 Oleaceae 真双子叶植物 菊类 唇形目 Lamiales 常绿或落叶乔木、灌木，稀藤本 单叶或复叶（羽状复叶、三出复叶），对生，稀互生；无托叶 聚伞花序、圆锥花序或簇生 花两性，辐射对称或两侧对称；花萼4裂或4齿；花冠合瓣，4裂（稀6-16裂）；雄蕊2枚（着生于花冠筒上），稀4枚；子房上位，2室 核果、蒴果、浆果或翅果 雄蕊常2枚为识别特征；女贞Ligustrum lucidum、白蜡树Fraxinus chinensis为行道树；茉莉花Jasminum sambac（芳香花卉）、连翘Forsythia suspensa（药用）、油橄榄Olea europaea（油料）"
     },
     {
       "id": "family-141",
@@ -2984,7 +2994,7 @@ window.BOTANY_DATA = {
       "nameCn": "玄参科",
       "nameLatin": "Scrophulariaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -2995,7 +3005,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，稀浆果",
         "特殊特征": "金鱼草Antirrhinum majus、毛地黄Digitalis purpurea为观赏植物；泡桐Paulownia tomentosa为速生用材树种"
       },
-      "searchText": "玄参科 Scrophulariaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 草本、灌木或乔木 单叶，对生、互生或轮生，全缘或有齿；无托叶 花单生或排成总状花序、穗状花序、聚伞花序 花两性，常两侧对称；花萼5裂；花冠合瓣，常2唇形（上唇2裂，下唇3裂），稀辐射对称；雄蕊4枚（2强雄蕊）或2枚，着生于花冠筒上；子房上位，2室 蒴果，稀浆果 金鱼草Antirrhinum majus、毛地黄Digitalis purpurea为观赏植物；泡桐Paulownia tomentosa为速生用材树种"
+      "searchText": "玄参科 Scrophulariaceae 真双子叶植物 菊类 唇形目 Lamiales 草本、灌木或乔木 单叶，对生、互生或轮生，全缘或有齿；无托叶 花单生或排成总状花序、穗状花序、聚伞花序 花两性，常两侧对称；花萼5裂；花冠合瓣，常2唇形（上唇2裂，下唇3裂），稀辐射对称；雄蕊4枚（2强雄蕊）或2枚，着生于花冠筒上；子房上位，2室 蒴果，稀浆果 金鱼草Antirrhinum majus、毛地黄Digitalis purpurea为观赏植物；泡桐Paulownia tomentosa为速生用材树种"
     },
     {
       "id": "family-142",
@@ -3003,7 +3013,7 @@ window.BOTANY_DATA = {
       "nameCn": "车前科",
       "nameLatin": "Plantaginaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3014,7 +3024,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，盖裂或瓣裂",
         "特殊特征": "车前Plantago asiatica全草和种子入药（利尿通淋、清热明目）"
       },
-      "searchText": "车前科 Plantaginaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 一年生或多年生草本 单叶，常基生，互生或对生，全缘或有齿 穗状花序，生于花葶顶端；花小 花两性，辐射对称或两侧对称；萼片4枚；花冠合瓣，4裂；雄蕊4枚；子房上位，2室 蒴果，盖裂或瓣裂 车前Plantago asiatica全草和种子入药（利尿通淋、清热明目）"
+      "searchText": "车前科 Plantaginaceae 真双子叶植物 菊类 唇形目 Lamiales 一年生或多年生草本 单叶，常基生，互生或对生，全缘或有齿 穗状花序，生于花葶顶端；花小 花两性，辐射对称或两侧对称；萼片4枚；花冠合瓣，4裂；雄蕊4枚；子房上位，2室 蒴果，盖裂或瓣裂 车前Plantago asiatica全草和种子入药（利尿通淋、清热明目）"
     },
     {
       "id": "family-143",
@@ -3022,7 +3032,7 @@ window.BOTANY_DATA = {
       "nameCn": "唇形科",
       "nameLatin": "Lamiaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3033,7 +3043,7 @@ window.BOTANY_DATA = {
         "果实类型": "4枚小坚果",
         "特殊特征": "茎四棱、叶对生、唇形花冠、2强雄蕊、4小坚果为五大识别特征；薄荷Mentha haplocalyx、藿香Agastache rugosa、丹参Salvia miltiorrhiza、黄芩Scutellaria baicalensis、益母草Leonurus japonicus、荆芥Schizonepeta tenuifolia为重要中药材"
       },
-      "searchText": "唇形科 Lamiaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 一年生或多年生草本，稀灌木；茎常四棱形（为识别特征）；常含芳香油 单叶，对生，稀轮生，全缘或有齿；无托叶 聚伞花序（轮伞花序）排成穗状、总状或圆锥状，腋生或顶生 花两性，两侧对称；花萼5裂，合生，常2唇形，宿存；花冠合瓣，5裂，2唇形（上唇2裂，下唇3裂，为识别特征）；雄蕊4枚，2长2短（2强雄蕊），稀仅2枚；子房上位，2深裂，花柱着生于子房裂隙基部 4枚小坚果 茎四棱、叶对生、唇形花冠、2强雄蕊、4小坚果为五大识别特征；薄荷Mentha haplocalyx、藿香Agastache rugosa、丹参Salvia miltiorrhiza、黄芩Scutellaria baicalensis、益母草Leonurus japonicus、荆芥Schizonepeta tenuifolia为重要中药材"
+      "searchText": "唇形科 Lamiaceae 真双子叶植物 菊类 唇形目 Lamiales 一年生或多年生草本，稀灌木；茎常四棱形（为识别特征）；常含芳香油 单叶，对生，稀轮生，全缘或有齿；无托叶 聚伞花序（轮伞花序）排成穗状、总状或圆锥状，腋生或顶生 花两性，两侧对称；花萼5裂，合生，常2唇形，宿存；花冠合瓣，5裂，2唇形（上唇2裂，下唇3裂，为识别特征）；雄蕊4枚，2长2短（2强雄蕊），稀仅2枚；子房上位，2深裂，花柱着生于子房裂隙基部 4枚小坚果 茎四棱、叶对生、唇形花冠、2强雄蕊、4小坚果为五大识别特征；薄荷Mentha haplocalyx、藿香Agastache rugosa、丹参Salvia miltiorrhiza、黄芩Scutellaria baicalensis、益母草Leonurus japonicus、荆芥Schizonepeta tenuifolia为重要中药材"
     },
     {
       "id": "family-144",
@@ -3041,7 +3051,7 @@ window.BOTANY_DATA = {
       "nameCn": "爵床科",
       "nameLatin": "Acanthaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3052,7 +3062,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果；种子常生于钩状种柄上",
         "特殊特征": "常见观赏植物：虾衣花Justicia brandegeana、麒麟吐珠；板蓝根（马蓝Baphicacanthus cusia）"
       },
-      "searchText": "爵床科 Acanthaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 草本、灌木或藤本 单叶，对生，全缘或有齿；无托叶 聚伞花序、穗状花序或圆锥花序 花两性，两侧对称；萼片4-5枚；花冠合瓣，2唇形或近辐射对称；雄蕊4枚或2枚；子房上位，2室 蒴果；种子常生于钩状种柄上 常见观赏植物：虾衣花Justicia brandegeana、麒麟吐珠；板蓝根（马蓝Baphicacanthus cusia）"
+      "searchText": "爵床科 Acanthaceae 真双子叶植物 菊类 唇形目 Lamiales 草本、灌木或藤本 单叶，对生，全缘或有齿；无托叶 聚伞花序、穗状花序或圆锥花序 花两性，两侧对称；萼片4-5枚；花冠合瓣，2唇形或近辐射对称；雄蕊4枚或2枚；子房上位，2室 蒴果；种子常生于钩状种柄上 常见观赏植物：虾衣花Justicia brandegeana、麒麟吐珠；板蓝根（马蓝Baphicacanthus cusia）"
     },
     {
       "id": "family-145",
@@ -3060,7 +3070,7 @@ window.BOTANY_DATA = {
       "nameCn": "紫葳科",
       "nameLatin": "Bignoniaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3071,7 +3081,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，长线形，室背开裂；种子扁平，具翅或毛",
         "特殊特征": "种子常具翅为识别特征；凌霄Campsis grandiflora、梓树Catalpa ovata为观赏树种"
       },
-      "searchText": "紫葳科 Bignoniaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 乔木、灌木或木质藤本；常具卷须 单叶或复叶（多为1-2回羽状复叶），对生或互生 聚伞花序、总状花序或圆锥花序 花大，两性，两侧对称；花萼5裂，常肿胀；花冠合瓣，5裂，常2唇形；雄蕊4枚，2强，第5枚退化；子房上位，2室 蒴果，长线形，室背开裂；种子扁平，具翅或毛 种子常具翅为识别特征；凌霄Campsis grandiflora、梓树Catalpa ovata为观赏树种"
+      "searchText": "紫葳科 Bignoniaceae 真双子叶植物 菊类 唇形目 Lamiales 乔木、灌木或木质藤本；常具卷须 单叶或复叶（多为1-2回羽状复叶），对生或互生 聚伞花序、总状花序或圆锥花序 花大，两性，两侧对称；花萼5裂，常肿胀；花冠合瓣，5裂，常2唇形；雄蕊4枚，2强，第5枚退化；子房上位，2室 蒴果，长线形，室背开裂；种子扁平，具翅或毛 种子常具翅为识别特征；凌霄Campsis grandiflora、梓树Catalpa ovata为观赏树种"
     },
     {
       "id": "family-146",
@@ -3079,7 +3089,7 @@ window.BOTANY_DATA = {
       "nameCn": "苦苣苔科",
       "nameLatin": "Gesneriaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3090,7 +3100,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果或浆果",
         "特殊特征": "常见观赏植物：非洲紫罗兰Saintpaulia ionantha、大岩桐Sinningia speciosa、报春苣苔Primulina"
       },
-      "searchText": "苦苣苔科 Gesneriaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 多年生草本、灌木或藤本 单叶，对生或轮生，稀互生，全缘或有齿；常肉质或革质 聚伞花序，腋生或顶生 花两性，两侧对称；萼片5枚；花冠合瓣，5裂，常2唇形；雄蕊2-4枚，稀5枚；子房上位或下位 蒴果或浆果 常见观赏植物：非洲紫罗兰Saintpaulia ionantha、大岩桐Sinningia speciosa、报春苣苔Primulina"
+      "searchText": "苦苣苔科 Gesneriaceae 真双子叶植物 菊类 唇形目 Lamiales 多年生草本、灌木或藤本 单叶，对生或轮生，稀互生，全缘或有齿；常肉质或革质 聚伞花序，腋生或顶生 花两性，两侧对称；萼片5枚；花冠合瓣，5裂，常2唇形；雄蕊2-4枚，稀5枚；子房上位或下位 蒴果或浆果 常见观赏植物：非洲紫罗兰Saintpaulia ionantha、大岩桐Sinningia speciosa、报春苣苔Primulina"
     },
     {
       "id": "family-147",
@@ -3098,7 +3108,7 @@ window.BOTANY_DATA = {
       "nameCn": "列当科",
       "nameLatin": "Orobanchaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3109,7 +3119,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果",
         "特殊特征": "肉苁蓉Cistanche deserticola（寄生植物）入药（补肾阳、益精血）；地黄Rehmannia glutinosa为重要中药材"
       },
-      "searchText": "列当科 Orobanchaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 草本，多为寄生植物（无叶绿素）或半寄生植物 叶退化为鳞片状或正常 穗状花序或总状花序 花两性，两侧对称；萼片4-5枚；花冠合瓣，2唇形；雄蕊4枚，2强；子房上位，2-4室 蒴果 肉苁蓉Cistanche deserticola（寄生植物）入药（补肾阳、益精血）；地黄Rehmannia glutinosa为重要中药材"
+      "searchText": "列当科 Orobanchaceae 真双子叶植物 菊类 唇形目 Lamiales 草本，多为寄生植物（无叶绿素）或半寄生植物 叶退化为鳞片状或正常 穗状花序或总状花序 花两性，两侧对称；萼片4-5枚；花冠合瓣，2唇形；雄蕊4枚，2强；子房上位，2-4室 蒴果 肉苁蓉Cistanche deserticola（寄生植物）入药（补肾阳、益精血）；地黄Rehmannia glutinosa为重要中药材"
     },
     {
       "id": "family-148",
@@ -3117,7 +3127,7 @@ window.BOTANY_DATA = {
       "nameCn": "马鞭草科",
       "nameLatin": "Verbenaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "唇形目",
       "orderLatin": "Lamiales",
       "traits": {
@@ -3128,7 +3138,7 @@ window.BOTANY_DATA = {
         "果实类型": "核果或蒴果",
         "特殊特征": "牡荆Vitex negundo果实入药；马鞭草Verbena officinalis全草入药"
       },
-      "searchText": "马鞭草科 Verbenaceae 真双子叶植物 蔷薇类 唇形目 Lamiales 常绿或落叶灌木、乔木或草本，稀藤本；常具芳香气味 单叶或复叶，对生，稀轮生，全缘或有齿 聚伞花序、穗状花序或头状花序 花两性，常两侧对称；萼4-5裂；花冠合瓣，4-5裂，2唇形；雄蕊4枚，2强；子房上位，2室 核果或蒴果 牡荆Vitex negundo果实入药；马鞭草Verbena officinalis全草入药"
+      "searchText": "马鞭草科 Verbenaceae 真双子叶植物 菊类 唇形目 Lamiales 常绿或落叶灌木、乔木或草本，稀藤本；常具芳香气味 单叶或复叶，对生，稀轮生，全缘或有齿 聚伞花序、穗状花序或头状花序 花两性，常两侧对称；萼4-5裂；花冠合瓣，4-5裂，2唇形；雄蕊4枚，2强；子房上位，2室 核果或蒴果 牡荆Vitex negundo果实入药；马鞭草Verbena officinalis全草入药"
     },
     {
       "id": "family-149",
@@ -3136,7 +3146,7 @@ window.BOTANY_DATA = {
       "nameCn": "茄科",
       "nameLatin": "Solanaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "茄目",
       "orderLatin": "Solanales",
       "traits": {
@@ -3147,7 +3157,7 @@ window.BOTANY_DATA = {
         "果实类型": "浆果或蒴果",
         "特殊特征": "常含生物碱（茄碱、阿托品等）；番茄Solanum lycopersicum、马铃薯S. tuberosum、茄子S. melongena、辣椒Capsicum annuum为世界重要蔬菜；烟草Nicotiana tabacum、曼陀罗Datura stramonium"
       },
-      "searchText": "茄科 Solanaceae 真双子叶植物 蔷薇类 茄目 Solanales 一年生或多年生草本、灌木或小乔木 单叶，互生，稀对生，全缘或有齿，稀羽状复叶；无托叶 聚伞花序、总状花序或花单生 花两性，辐射对称；萼片5枚，合生，宿存；花冠合瓣，常5裂，旋转状排列；雄蕊5枚，着生于花冠筒上，与花冠裂片互生；子房上位，2室（常不完全），中轴胎座 浆果或蒴果 常含生物碱（茄碱、阿托品等）；番茄Solanum lycopersicum、马铃薯S. tuberosum、茄子S. melongena、辣椒Capsicum annuum为世界重要蔬菜；烟草Nicotiana tabacum、曼陀罗Datura stramonium"
+      "searchText": "茄科 Solanaceae 真双子叶植物 菊类 茄目 Solanales 一年生或多年生草本、灌木或小乔木 单叶，互生，稀对生，全缘或有齿，稀羽状复叶；无托叶 聚伞花序、总状花序或花单生 花两性，辐射对称；萼片5枚，合生，宿存；花冠合瓣，常5裂，旋转状排列；雄蕊5枚，着生于花冠筒上，与花冠裂片互生；子房上位，2室（常不完全），中轴胎座 浆果或蒴果 常含生物碱（茄碱、阿托品等）；番茄Solanum lycopersicum、马铃薯S. tuberosum、茄子S. melongena、辣椒Capsicum annuum为世界重要蔬菜；烟草Nicotiana tabacum、曼陀罗Datura stramonium"
     },
     {
       "id": "family-150",
@@ -3155,7 +3165,7 @@ window.BOTANY_DATA = {
       "nameCn": "旋花科",
       "nameLatin": "Convolvulaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "茄目",
       "orderLatin": "Solanales",
       "traits": {
@@ -3166,7 +3176,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果或浆果",
         "特殊特征": "花冠漏斗状、缠绕茎为识别特征；甘薯Ipomoea batatas为重要粮食作物；牵牛Pharbitis nil为观赏植物；菟丝子Cuscuta chinensis为寄生植物，种子入药"
       },
-      "searchText": "旋花科 Convolvulaceae 真双子叶植物 蔷薇类 茄目 Solanales 草本、灌木或乔木，常为缠绕藤本；常具乳汁 单叶，互生，全缘或有齿，稀分裂；有托叶 花单生或排成聚伞花序、总状花序 花两性，辐射对称；萼片5枚，宿存；花冠合瓣，常漏斗状或钟状，5裂；雄蕊5枚，着生于花冠基部；子房上位，2室（常不完全），中轴胎座或侧膜胎座 蒴果或浆果 花冠漏斗状、缠绕茎为识别特征；甘薯Ipomoea batatas为重要粮食作物；牵牛Pharbitis nil为观赏植物；菟丝子Cuscuta chinensis为寄生植物，种子入药"
+      "searchText": "旋花科 Convolvulaceae 真双子叶植物 菊类 茄目 Solanales 草本、灌木或乔木，常为缠绕藤本；常具乳汁 单叶，互生，全缘或有齿，稀分裂；有托叶 花单生或排成聚伞花序、总状花序 花两性，辐射对称；萼片5枚，宿存；花冠合瓣，常漏斗状或钟状，5裂；雄蕊5枚，着生于花冠基部；子房上位，2室（常不完全），中轴胎座或侧膜胎座 蒴果或浆果 花冠漏斗状、缠绕茎为识别特征；甘薯Ipomoea batatas为重要粮食作物；牵牛Pharbitis nil为观赏植物；菟丝子Cuscuta chinensis为寄生植物，种子入药"
     },
     {
       "id": "family-151",
@@ -3174,7 +3184,7 @@ window.BOTANY_DATA = {
       "nameCn": "夹竹桃科",
       "nameLatin": "Apocynaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "龙胆目",
       "orderLatin": "Gentianales",
       "traits": {
@@ -3185,7 +3195,7 @@ window.BOTANY_DATA = {
         "果实类型": "蓇葖果、浆果、核果或蒴果",
         "特殊特征": "常含强心苷或生物碱（有毒）；罗布麻Apocynum venetum纤维纺织用；长春花Catharanthus roseus提取抗癌药；夹竹桃Nerium indicum为观赏植物；萝芙木Rauwolfia verticillata提取降压药（利血平）"
       },
-      "searchText": "夹竹桃科 Apocynaceae 真双子叶植物 蔷薇类 龙胆目 Gentianales 常绿或落叶乔木、灌木或藤本，稀草本；常具乳汁或水液 单叶，对生或轮生，全缘，羽状脉；无托叶 聚伞花序、总状花序或圆锥花序 花两性，辐射对称；花萼5裂；花冠合瓣，高脚碟状、漏斗状或钟状，5裂，裂片旋转状排列；雄蕊5枚，着生于花冠筒上，花药箭头形，腹面紧贴柱头；常具副花冠（花冠筒内的一系列鳞片或毛状体）；子房上位，2心皮合生 蓇葖果、浆果、核果或蒴果 常含强心苷或生物碱（有毒）；罗布麻Apocynum venetum纤维纺织用；长春花Catharanthus roseus提取抗癌药；夹竹桃Nerium indicum为观赏植物；萝芙木Rauwolfia verticillata提取降压药（利血平）"
+      "searchText": "夹竹桃科 Apocynaceae 真双子叶植物 菊类 龙胆目 Gentianales 常绿或落叶乔木、灌木或藤本，稀草本；常具乳汁或水液 单叶，对生或轮生，全缘，羽状脉；无托叶 聚伞花序、总状花序或圆锥花序 花两性，辐射对称；花萼5裂；花冠合瓣，高脚碟状、漏斗状或钟状，5裂，裂片旋转状排列；雄蕊5枚，着生于花冠筒上，花药箭头形，腹面紧贴柱头；常具副花冠（花冠筒内的一系列鳞片或毛状体）；子房上位，2心皮合生 蓇葖果、浆果、核果或蒴果 常含强心苷或生物碱（有毒）；罗布麻Apocynum venetum纤维纺织用；长春花Catharanthus roseus提取抗癌药；夹竹桃Nerium indicum为观赏植物；萝芙木Rauwolfia verticillata提取降压药（利血平）"
     },
     {
       "id": "family-152",
@@ -3193,7 +3203,7 @@ window.BOTANY_DATA = {
       "nameCn": "茜草科",
       "nameLatin": "Rubiaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "龙胆目",
       "orderLatin": "Gentianales",
       "traits": {
@@ -3204,7 +3214,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果、浆果或核果",
         "特殊特征": "托叶是重要识别特征；咖啡Coffea arabica为世界三大饮料之一；栀子Gardenia jasminoides果实入药（清热泻火）和作染料；金鸡纳Cinchona提取奎宁；钩藤Uncaria rhynchophylla带钩茎枝入药"
       },
-      "searchText": "茜草科 Rubiaceae 真双子叶植物 蔷薇类 龙胆目 Gentianales 乔木、灌木或草本，稀藤本 单叶，对生或轮生，全缘，羽状脉；托叶2枚，生于叶柄间或叶柄内（为识别特征） 聚伞花序排成圆锥状、伞房状或头状，稀花单生 花两性，辐射对称；萼4-5裂；花冠合瓣，4-5裂，漏斗状、高脚碟状或钟状；雄蕊与花冠裂片同数且互生，着生于花冠筒上；子房下位，2室 蒴果、浆果或核果 托叶是重要识别特征；咖啡Coffea arabica为世界三大饮料之一；栀子Gardenia jasminoides果实入药（清热泻火）和作染料；金鸡纳Cinchona提取奎宁；钩藤Uncaria rhynchophylla带钩茎枝入药"
+      "searchText": "茜草科 Rubiaceae 真双子叶植物 菊类 龙胆目 Gentianales 乔木、灌木或草本，稀藤本 单叶，对生或轮生，全缘，羽状脉；托叶2枚，生于叶柄间或叶柄内（为识别特征） 聚伞花序排成圆锥状、伞房状或头状，稀花单生 花两性，辐射对称；萼4-5裂；花冠合瓣，4-5裂，漏斗状、高脚碟状或钟状；雄蕊与花冠裂片同数且互生，着生于花冠筒上；子房下位，2室 蒴果、浆果或核果 托叶是重要识别特征；咖啡Coffea arabica为世界三大饮料之一；栀子Gardenia jasminoides果实入药（清热泻火）和作染料；金鸡纳Cinchona提取奎宁；钩藤Uncaria rhynchophylla带钩茎枝入药"
     },
     {
       "id": "family-153",
@@ -3212,7 +3222,7 @@ window.BOTANY_DATA = {
       "nameCn": "龙胆科",
       "nameLatin": "Gentianaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "龙胆目",
       "orderLatin": "Gentianales",
       "traits": {
@@ -3223,7 +3233,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果，2瓣裂",
         "特殊特征": "龙胆Gentiana scabra根入药（清热燥湿、泻肝胆火）"
       },
-      "searchText": "龙胆科 Gentianaceae 真双子叶植物 蔷薇类 龙胆目 Gentianales 一年生或多年生草本 单叶，对生，全缘，无托叶；无托叶 聚伞花序或花单生 花两性，辐射对称；萼4-5裂；花冠合瓣，常漏斗状或钟状，4-5裂，裂片间常有褶或附属物；雄蕊与花冠裂片同数且互生；子房上位，1室 蒴果，2瓣裂 龙胆Gentiana scabra根入药（清热燥湿、泻肝胆火）"
+      "searchText": "龙胆科 Gentianaceae 真双子叶植物 菊类 龙胆目 Gentianales 一年生或多年生草本 单叶，对生，全缘，无托叶；无托叶 聚伞花序或花单生 花两性，辐射对称；萼4-5裂；花冠合瓣，常漏斗状或钟状，4-5裂，裂片间常有褶或附属物；雄蕊与花冠裂片同数且互生；子房上位，1室 蒴果，2瓣裂 龙胆Gentiana scabra根入药（清热燥湿、泻肝胆火）"
     },
     {
       "id": "family-154",
@@ -3231,7 +3241,7 @@ window.BOTANY_DATA = {
       "nameCn": "马钱科",
       "nameLatin": "Loganiaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "龙胆目",
       "orderLatin": "Gentianales",
       "traits": {
@@ -3242,7 +3252,7 @@ window.BOTANY_DATA = {
         "果实类型": "蒴果、浆果或核果",
         "特殊特征": "马钱子Strychnos nux-vomica种子含士的宁（剧毒，但少量入药通络止痛）"
       },
-      "searchText": "马钱科 Loganiaceae 真双子叶植物 蔷薇类 龙胆目 Gentianales 乔木、灌木或藤本，稀草本 单叶，对生，全缘；无托叶 聚伞花序或圆锥花序 花两性，辐射对称；萼4-5裂；花冠合瓣，4-5裂；雄蕊与花冠裂片同数且对生；子房上位，2室 蒴果、浆果或核果 马钱子Strychnos nux-vomica种子含士的宁（剧毒，但少量入药通络止痛）"
+      "searchText": "马钱科 Loganiaceae 真双子叶植物 菊类 龙胆目 Gentianales 乔木、灌木或藤本，稀草本 单叶，对生，全缘；无托叶 聚伞花序或圆锥花序 花两性，辐射对称；萼4-5裂；花冠合瓣，4-5裂；雄蕊与花冠裂片同数且对生；子房上位，2室 蒴果、浆果或核果 马钱子Strychnos nux-vomica种子含士的宁（剧毒，但少量入药通络止痛）"
     },
     {
       "id": "family-155",
@@ -3250,7 +3260,7 @@ window.BOTANY_DATA = {
       "nameCn": "紫草科",
       "nameLatin": "Boraginaceae",
       "section": "真双子叶植物",
-      "clade": "蔷薇类",
+      "clade": "菊类",
       "orderCn": "紫草目",
       "orderLatin": "Boraginales",
       "traits": {
@@ -3261,7 +3271,13 @@ window.BOTANY_DATA = {
         "果实类型": "4枚小坚果",
         "特殊特征": "蝎尾状聚伞花序和粗硬毛为识别特征；紫草Lithospermum erythrorhizon根入药（凉血活血）"
       },
-      "searchText": "紫草科 Boraginaceae 真双子叶植物 蔷薇类 紫草目 Boraginales 一年生或多年生草本，稀灌木；常具粗硬毛 单叶，互生，全缘，无托叶 聚伞花序排成蝎尾状（一侧伸长），为识别特征 花两性，辐射对称；萼片5裂；花冠合瓣，5裂，常呈钟状或管状；雄蕊5枚，着生于花冠筒上；子房上位，2深裂 4枚小坚果 蝎尾状聚伞花序和粗硬毛为识别特征；紫草Lithospermum erythrorhizon根入药（凉血活血）"
+      "searchText": "紫草科 Boraginaceae 真双子叶植物 菊类 紫草目 Boraginales 一年生或多年生草本，稀灌木；常具粗硬毛 单叶，互生，全缘，无托叶 聚伞花序排成蝎尾状（一侧伸长），为识别特征 花两性，辐射对称；萼片5裂；花冠合瓣，5裂，常呈钟状或管状；雄蕊5枚，着生于花冠筒上；子房上位，2深裂 4枚小坚果 蝎尾状聚伞花序和粗硬毛为识别特征；紫草Lithospermum erythrorhizon根入药（凉血活血）"
     }
-  ]
+  ],
+  "sourceNotes": {
+    "family-005": " 木兰类是被子植物中较早分化出来的一个主要分支，多为木本，花被常为离生，雄蕊和心皮多为多数离生，保留了较多的原始特征。包括白樟目、胡椒目、木兰目和金粟兰目。",
+    "family-014": " 单子叶植物是被子植物两大主要分支之一，种子具1枚子叶，茎内维管束散生，叶脉常为平行脉或弧形脉，花部常3基数。包括菖蒲目、泽泻目、薯蓣目、露兜树目、百合目、天门冬目、棕榈目、鸭跖草目、姜目和禾本目。",
+    "family-047": " 真双子叶植物是被子植物中最大的分支，种子具2枚子叶，花粉为三沟型（tricolpate）或其衍生类型。包括毛茛目、山龙眼目、昆栏树目、黄杨目、五桠果目、虎耳草目、超蔷薇类和超菊类等。 真双子叶植物的基部群，多为草本或木质藤本。",
+    "family-063": " 超蔷薇类是核心真双子叶植物的一大分支，包括葡萄目、蒺藜目、豆目、蔷薇目、壳斗目、葫芦目、卫矛目、酢浆草目、金虎尾目、桃金娘目、牻牛儿苗目、缨子木目、腺椒树目、锦葵目、无患子目、十字花目和红珊藤目。"
+  }
 };

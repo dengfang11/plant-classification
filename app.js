@@ -2,63 +2,7 @@
   const data = window.BOTANY_DATA;
   const fields = data.meta.fields;
 
-  const fieldConfig = [
-    {
-      key: "植株类型",
-      hint: "例如：多年生草本、木质藤本、水生、具乳汁",
-      chips: ["草本", "木本", "乔木", "灌木", "藤本", "水生", "肉质", "寄生", "具乳汁", "芳香"],
-    },
-    {
-      key: "叶形",
-      hint: "例如：单叶互生、对生、全缘、羽状脉、有托叶",
-      chips: ["单叶", "复叶", "互生", "对生", "轮生", "基生", "全缘", "锯齿", "掌状脉", "羽状脉", "平行脉", "托叶", "无托叶"],
-    },
-    {
-      key: "花序类型",
-      hint: "例如：头状花序、穗状花序、肉穗花序、花单生",
-      chips: ["单生", "总状花序", "穗状花序", "圆锥花序", "聚伞花序", "头状花序", "伞形花序", "肉穗花序", "佛焰苞", "小穗"],
-    },
-    {
-      key: "花部构造",
-      hint: "例如：花两性、两侧对称、雄蕊多数、子房下位",
-      chips: ["花两性", "单性", "辐射对称", "两侧对称", "花被片6枚", "雄蕊多数", "子房上位", "子房下位", "四强雄蕊", "2强雄蕊", "聚药雄蕊", "唇形花冠"],
-    },
-    {
-      key: "果实类型",
-      hint: "例如：蒴果、浆果、核果、颖果、双悬果",
-      chips: ["蒴果", "浆果", "核果", "瘦果", "坚果", "小坚果", "蓇葖果", "荚果", "颖果", "双悬果", "翅果"],
-    },
-    {
-      key: "特殊特征",
-      hint: "例如：托叶环痕、茎四棱、冠毛、刺座、卷须",
-      chips: ["托叶环痕", "四棱形", "乳汁", "芳香油", "卷须", "佛焰苞", "冠毛", "刺座", "三棱形", "闭合叶鞘", "托叶鞘", "蝶形花冠"],
-    },
-  ];
-
-  const knownTerms = [
-    "一年生", "二年生", "多年生", "草本", "木本", "乔木", "灌木", "藤本", "木质藤本", "草质藤本", "水生", "湿生", "沉水",
-    "浮水", "挺水", "肉质", "寄生", "半寄生", "无叶绿素", "具乳汁", "乳汁", "芳香", "有毒", "具刺", "刺",
-    "单叶", "复叶", "羽状复叶", "掌状复叶", "三出复叶", "互生", "对生", "轮生", "基生", "簇生", "二列", "螺旋状",
-    "全缘", "锯齿", "有齿", "浅裂", "深裂", "分裂", "线形", "披针形", "卵形", "心形", "箭形", "盾形", "掌状脉",
-    "羽状脉", "平行脉", "弧形脉", "托叶", "无托叶", "托叶鞘", "叶鞘", "闭合叶鞘", "叶舌", "叶耳", "革质",
-    "花单生", "单生", "总状花序", "穗状花序", "圆锥花序", "聚伞花序", "头状花序", "伞形花序", "复伞形花序",
-    "肉穗花序", "葇荑花序", "小穗", "佛焰苞", "总苞", "花葶", "腋生", "顶生", "与叶对生",
-    "花两性", "两性", "单性", "雌雄异株", "雌雄同株", "辐射对称", "两侧对称", "无花被", "花被片", "萼片", "花瓣",
-    "合瓣", "离生", "雄蕊多数", "雄蕊3枚", "雄蕊4枚", "雄蕊5枚", "雄蕊6枚", "雄蕊10枚", "四强雄蕊", "2强雄蕊",
-    "二体雄蕊", "聚药雄蕊", "合蕊柱", "心皮多数", "心皮离生", "心皮合生", "子房上位", "子房下位", "半下位",
-    "侧膜胎座", "中轴胎座", "基底胎座", "唇形花冠", "蝶形花冠", "十字形", "花粉块", "冠毛",
-    "蒴果", "浆果", "核果", "瘦果", "坚果", "小坚果", "蓇葖果", "聚合蓇葖果", "聚合瘦果", "聚合坚果", "聚花果",
-    "荚果", "颖果", "双悬果", "长角果", "短角果", "翅果", "胞果", "分果", "柑果", "梨果", "聚合浆果",
-    "托叶环痕", "茎四棱", "四棱形", "卷须", "叶柄卷须", "刺座", "气生根", "支柱根", "假鳞茎", "根状茎", "鳞茎",
-    "块茎", "块根", "油腺点", "透明腺点", "辛辣气味", "腐臭气味", "芳香油", "生物碱", "草酸钙针晶", "假种皮",
-    "三棱形", "扁平", "宿存", "药用", "观赏", "食虫", "捕虫器", "瓶状", "肉质茎",
-    ...fieldConfig.flatMap((field) => field.chips),
-    ...data.families.flatMap((family) => [family.nameCn, family.nameLatin, family.orderCn, family.orderLatin, family.section, family.clade].filter(Boolean)),
-  ]
-    .map(normalize)
-    .filter(Boolean)
-    .sort((a, b) => b.length - a.length);
-
+  const { fieldConfig } = window.Botany;
   const state = {
     global: "",
     traits: Object.fromEntries(fields.map((field) => [field, ""])),
@@ -288,7 +232,7 @@
   function appendTrait(field, value) {
     const textarea = document.querySelector(`[data-trait="${cssEscape(field)}"]`);
     const current = state.traits[field].trim();
-    const next = current.includes(value) ? current : `${current}${current ? " " : ""}${value}`;
+    const next = current.split(/[\s,，、]+/).includes(value) ? current : `${current}${current ? " " : ""}${value}`;
     state.traits[field] = next;
     textarea.value = next;
     textarea.focus();
@@ -301,7 +245,7 @@
     state.section = "all";
     state.order = "all";
     state.hitsOnly = true;
-    state.traits = { ...state.traits, ...sample };
+    state.traits = Object.fromEntries(fields.map(f=>[f,sample[f]||""]));
     syncControls();
     refreshTraitFieldStates();
     update();
@@ -322,8 +266,8 @@
 
   function update() {
     state.updateTick += 1;
-    document.body.classList.toggle("has-query", getQueryTokens().all.length > 0);
     state.latestScores = scoreFamilies();
+    document.body.classList.toggle("has-query", state.tokens.length > 0);
     const visible = getVisibleScores();
     if (!visible.some((item) => item.family.id === state.selectedId)) {
       state.selectedId = visible[0]?.family.id || data.families[0]?.id || null;
@@ -342,85 +286,25 @@
   }
 
   function scoreFamilies() {
-    const tokenMap = getQueryTokens();
-    const hasQuery = tokenMap.all.length > 0;
-
+    const previous = state.tokens;
+    state.tokens = window.Botany.query(state.traits,state.global);
+    if (JSON.stringify(previous)!==JSON.stringify(state.tokens)) state.selectedId=null;
     return data.families
-      .filter((family) => {
-        if (state.section !== "all" && family.section !== state.section) return false;
-        if (state.order !== "all" && `${family.orderCn}|${family.orderLatin}` !== state.order) return false;
-        return true;
-      })
-      .map((family) => scoreFamily(family, tokenMap, hasQuery))
-      .sort((a, b) => {
-        if (hasQuery && b.score !== a.score) return b.score - a.score;
-        if (hasQuery && b.directMatches !== a.directMatches) return b.directMatches - a.directMatches;
-        return a.family.number - b.family.number;
-      });
+      .filter(f => (state.section === "all" || f.section === state.section)
+        && (state.order === "all" || f.orderCn+"|"+f.orderLatin === state.order))
+      .map(f => window.Botany.scoreFamily(f,state.tokens))
+      .sort(window.Botany.rank);
   }
 
   function getVisibleScores() {
-    const hasQuery = getQueryTokens().all.length > 0;
-    if (!hasQuery || !state.hitsOnly) return state.latestScores;
-    return state.latestScores.filter((item) => item.score > 0);
-  }
-
-  function getQueryTokens() {
-    const byField = Object.fromEntries(fields.map((field) => [field, tokenize(state.traits[field])]));
-    const globalTokens = tokenize(state.global);
-    const all = unique([...globalTokens, ...fields.flatMap((field) => byField[field])]);
-    return { byField, globalTokens, all };
-  }
-
-  function scoreFamily(family, tokenMap, hasQuery) {
-    let score = 0;
-    let maxScore = 0;
-    let directMatches = 0;
-    const evidence = {};
-    const searchText = normalize(family.searchText);
-
-    for (const token of tokenMap.globalTokens) {
-      maxScore += 8;
-      if (searchText.includes(token)) {
-        score += nameOrTaxonomyHit(family, token) ? 14 : 8;
-        directMatches += 1;
-        addEvidence(evidence, "全文", token);
-      }
-    }
-
-    for (const field of fields) {
-      const fieldText = normalize(family.traits[field] || "");
-      for (const token of tokenMap.byField[field]) {
-        maxScore += 12;
-        if (fieldText.includes(token)) {
-          score += 12 + Math.min(6, token.length * 0.6);
-          directMatches += 1;
-          addEvidence(evidence, field, token);
-        } else if (searchText.includes(token)) {
-          score += 4;
-          addEvidence(evidence, "跨字段", token);
-        }
-      }
-    }
-
-    const confidence = hasQuery && maxScore > 0 ? Math.min(99, Math.round((score / maxScore) * 100)) : 0;
-    return { family, score, confidence, directMatches, evidence };
-  }
-
-  function nameOrTaxonomyHit(family, token) {
-    return [family.nameCn, family.nameLatin, family.orderCn, family.orderLatin, family.section, family.clade]
-      .filter(Boolean)
-      .some((value) => normalize(value).includes(token));
-  }
-
-  function addEvidence(evidence, field, token) {
-    evidence[field] ||= new Set();
-    evidence[field].add(token);
+    return state.hitsOnly && state.tokens.length
+      ? state.latestScores.filter(item => item.directMatches > 0)
+      : state.latestScores;
   }
 
   function renderResults() {
     const visible = getVisibleScores();
-    const hasQuery = getQueryTokens().all.length > 0;
+    const hasQuery = state.tokens.length > 0;
     const total = state.latestScores.length;
 
     if (!visible.length) {
@@ -429,7 +313,7 @@
       els.resultList.innerHTML = `
         <div class="no-results">
           <strong>没有明确命中。</strong>
-          <p>可尝试缩短关键词，例如把“叶子对生且茎四棱形”拆成“对生 四棱形”。</p>
+          <p>可取消“仅显示命中”查看冲突和未知性状，或尝试其他关键词。</p>
         </div>
       `;
       window.setTimeout(() => els.resultList.classList.remove("is-updating"), 280);
@@ -456,7 +340,7 @@
       .join("");
     const clade = family.clade ? ` · ${family.clade}` : "";
     const score = hasQuery
-      ? `<span class="score-pill">${item.confidence}%</span>`
+      ? `<span class="score-pill">${item.rate}</span>`
       : `<span class="score-pill browse-pill">NO.${family.number}</span>`;
 
     return `
@@ -466,7 +350,7 @@
         data-family-id="${escapeAttr(family.id)}"
         style="--i:${Math.min(index, 12)}; --row-delay:${Math.min(index, 12) * 26}ms"
         aria-pressed="${family.id === state.selectedId}"
-        aria-label="${escapeAttr(`${family.nameCn}，${hasQuery ? `匹配度 ${item.confidence}%` : `第 ${family.number} 号条目`}`)}"
+        aria-label="${escapeAttr(`${family.nameCn}，${hasQuery ? `性状匹配率 ${item.rate}` : `第 ${family.number} 号条目`}`)}"
       >
         <span class="result-topline">
           <span class="result-name">
@@ -476,22 +360,21 @@
           ${score}
         </span>
         <span class="result-meta">${escapeHtml(family.section)}${escapeHtml(clade)} · ${escapeHtml(family.orderCn)}</span>
-        <span class="evidence-line">${evidenceTags || "原文条目浏览"}</span>
+        <span class="evidence-line">${evidenceTags || (hasQuery ? "无支持证据" : "原文条目浏览")}</span>
       </button>
     `;
   }
 
   function renderDetail() {
-    const selected = state.latestScores.find((item) => item.family.id === state.selectedId)
-      || state.latestScores[0]
-      || { family: data.families[0], confidence: 0, evidence: {} };
-    const family = selected.family;
-    if (!family) return;
-
-    const tokenMap = getQueryTokens();
-    const activeTokens = tokenMap.all;
+    const visible = getVisibleScores();
+    const selected = visible.find(item => item.family.id === state.selectedId) || visible[0];
+    if (!selected) {
+      els.detail.innerHTML = '<p class="no-results">没有可显示的候选。可取消“仅显示命中”查看冲突和未知性状。</p>';
+      return;
+    }
+    const {family,profile,metrics,details} = selected;
     const clade = family.clade ? ` · ${family.clade}` : "";
-    const confidenceText = tokenMap.all.length ? `${selected.confidence}%` : "浏览";
+    const confidenceText = state.tokens.length ? selected.rate : "浏览";
     const hue = 118 + (family.number % 8) * 14;
     const platePosition = `${32 + (family.number % 5) * 9}% ${8 + (family.number % 7) * 4}%`;
 
@@ -508,17 +391,21 @@
             <p class="latin">${escapeHtml(family.nameLatin)}</p>
             <p class="taxonomy-line">${escapeHtml(family.section)}${escapeHtml(clade)} · ${escapeHtml(family.orderCn)} ${escapeHtml(family.orderLatin)}</p>
           </div>
-          <div class="confidence-block" aria-label="匹配度">
+          <div class="confidence-block" aria-label="性状匹配率">
             <span class="confidence-value">${escapeHtml(confidenceText)}</span>
-            <span class="confidence-caption">${tokenMap.all.length ? "匹配度" : "资料模式"}</span>
+            <span class="confidence-caption">${state.tokens.length ? "性状匹配率" : "资料模式"}</span>
           </div>
         </header>
 
-        <section class="trait-grid" aria-label="原文分类特征">
-          ${fields
-            .map((field, index) => renderTraitCard(field, family.traits[field], activeTokens, index))
-            .join("")}
-        </section>
+        ${details.length ? `<section class="assessment">
+          <dl>${Object.entries(metrics).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+          <p>${details.map(escapeHtml).join("　")}</p>
+          <small>兼容计半分，未知不计入匹配率。匹配率不代表鉴定概率。</small>
+        </section>` : ""}
+        ${profile!==family ? "<h3>当前依据 · 浮萍亚科（原浮萍科 Lemnaceae）</h3>" : ""}
+        ${renderProfile(profile,selected.highlights)}
+        ${family.supplement ? `<details><summary>${profile===family?"浮萍亚科（原浮萍科 Lemnaceae）":"天南星科主条目"}</summary>
+          ${renderProfile(profile===family?family.supplement:family)}</details>` : ""}
 
         <div class="detail-actions">
           <button class="small-button" type="button" data-copy-summary>复制判别摘要</button>
@@ -536,9 +423,22 @@
     });
   }
 
-  function renderTraitCard(field, text, activeTokens, index) {
+  function renderProfile(profile,highlights={}) {
+    return `<section class="trait-grid" aria-label="原文分类特征">
+      ${fields.map((field,i)=>renderTraitCard(field,profile.traits[field],i,highlights[field])).join("")}
+    </section>`;
+  }
+
+  function highlightText(text,terms) {
+    if (!terms?.size) return escapeHtml(text);
+    const pattern = [...terms].sort((a,b)=>b.length-a.length).map(escapeRegExp).join("|");
+    return text.split(new RegExp("("+pattern+")","ig")).map((s,i)=>
+      i%2 ? "<mark>"+escapeHtml(s)+"</mark>" : escapeHtml(s)).join("");
+  }
+
+  function renderTraitCard(field, text, index,terms) {
     const body = text
-      ? highlightText(text, activeTokens)
+      ? highlightText(text,terms)
       : `<span class="missing-text">原文未列出。</span>`;
 
     return `
@@ -560,7 +460,9 @@
     const summary = [
       `${family.nameCn} ${family.nameLatin}`,
       `${family.section}${family.clade ? ` · ${family.clade}` : ""} · ${family.orderCn} ${family.orderLatin}`,
-      `匹配度：${item.confidence || 0}%`,
+      ...(item.profile!==family?["依据浮萍亚科资料"]:[]),
+      ...Object.entries(item.metrics).map(([k,v])=>k+"　"+v),
+      ...item.details,
       `证据：${evidence}`,
     ].join("\n");
 
@@ -728,55 +630,6 @@
 
   function flattenEvidence(evidence) {
     return Object.entries(evidence).flatMap(([field, tokens]) => [...tokens].map((token) => ({ field, token })));
-  }
-
-  function tokenize(value) {
-    const source = normalize(value);
-    if (!source) return [];
-
-    const tokens = new Set();
-    const fragments = source
-      .split(/[\s,，、。；;：:|/]+/u)
-      .map((part) => part.trim())
-      .filter(Boolean);
-
-    for (const fragment of fragments) {
-      for (const term of knownTerms) {
-        if (term.length >= 2 && fragment.includes(term)) {
-          tokens.add(term);
-        }
-      }
-      if (fragment.length >= 2 && fragment.length <= 18) {
-        tokens.add(fragment);
-      }
-    }
-
-    return unique([...tokens]).sort((a, b) => b.length - a.length);
-  }
-
-  function highlightText(text, tokens) {
-    if (!tokens.length) return escapeHtml(text);
-    const escaped = escapeHtml(text);
-    const safeTokens = tokens
-      .filter((token) => token.length >= 2)
-      .sort((a, b) => b.length - a.length)
-      .map(escapeRegExp);
-    if (!safeTokens.length) return escaped;
-
-    const pattern = new RegExp(`(${safeTokens.join("|")})`, "gi");
-    return escaped.replace(pattern, "<mark>$1</mark>");
-  }
-
-  function normalize(value) {
-    return String(value || "")
-      .toLowerCase()
-      .replace(/[()（）［］\[\]【】「」『』]/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-
-  function unique(values) {
-    return [...new Set(values.filter(Boolean))];
   }
 
   function escapeHtml(value) {

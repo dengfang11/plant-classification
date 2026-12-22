@@ -1,3 +1,4 @@
+import { correct } from "./apg4.mjs";
 import { execFileSync } from "node:child_process";
 import { writeFileSync } from "node:fs";
 import path from "node:path";
@@ -187,7 +188,7 @@ const payload = {
 
 writeFileSync(
   outFile,
-  `window.BOTANY_DATA = ${JSON.stringify(payload, null, 2)};\n`,
+  `window.BOTANY_DATA = ${JSON.stringify(correct(payload), null, 2)};\n`,
   "utf8",
 );
 
