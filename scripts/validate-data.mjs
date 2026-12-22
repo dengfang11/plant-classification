@@ -12,10 +12,22 @@ if (!data?.families?.length) {
   errors.push("No family data found.");
 }
 
-if (data.families.length !== 155) {
-  errors.push(`Expected 155 families from the parsed document; found ${data.families.length}.`);
+if (data.families.length !== 154) {
+  errors.push(`Expected 154 families from the parsed document; found ${data.families.length}.`);
 }
 
+const catalog = readFileSync(new URL("./apg4.tsv",import.meta.url),"utf8").trimEnd();
+const current = data.families.map(f=>[f.nameCn,f.nameLatin,f.orderCn,f.orderLatin,f.section,f.clade].join("\t").trimEnd()).join("\n").trimEnd();
+if (catalog!==current) errors.push("Taxonomy differs from reviewed APG IV subset.");
+if (data.meta.familyCount!==154 || data.orders.length!==49 ||
+    new Set(data.families.map(f=>f.nameLatin)).size!==154 ||
+    new Set(data.orders.map(o=>o.nameLatin)).size!==49) errors.push("Count or uniqueness error.");
+for (const o of data.orders) {
+  const members=data.families.filter(f=>f.orderLatin===o.nameLatin);
+  if (!members.length || members.length!==o.count || members.some(f=>f.orderCn!==o.nameCn||f.section!==o.section))
+    errors.push("Invalid order: "+o.nameLatin);
+}
+if (data.families.find(f=>f.nameLatin==="Araceae")?.supplement?.nameLatin!=="Lemnaceae") errors.push("Missing duckweed profile");
 const nonFamilies = data.families.filter((family) => !family.nameCn.endsWith("科"));
 if (nonFamilies.length) {
   errors.push(`Non-family headings leaked into data: ${nonFamilies.map((item) => item.nameCn).join(", ")}`);

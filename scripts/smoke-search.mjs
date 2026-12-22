@@ -6,62 +6,14 @@ const sandbox = { window: {} };
 vm.runInNewContext(code, sandbox);
 
 const data = sandbox.window.BOTANY_DATA;
-const fields = data.meta.fields;
-
-const terms = [
-  "草本", "木本", "乔木", "灌木", "藤本", "水生", "肉质", "寄生", "单叶", "复叶", "互生", "对生", "轮生",
-  "全缘", "托叶", "无托叶", "托叶环痕", "总状花序", "穗状花序", "头状花序", "肉穗花序", "佛焰苞",
-  "花两性", "两侧对称", "雄蕊多数", "四强雄蕊", "2强雄蕊", "聚药雄蕊", "子房上位", "子房下位",
-  "蒴果", "浆果", "核果", "瘦果", "小坚果", "颖果", "荚果", "双悬果", "冠毛", "四棱形", "茎常四棱形",
-  "唇形花冠", "小穗", "叶舌", "叶耳", "花粉块",
-];
-
-function normalize(value) {
-  return String(value || "")
-    .toLowerCase()
-    .replace(/[()（）［］\[\]【】「」『』]/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+for (const file of ["vocabulary","matching","scoring"]) {
+  vm.runInNewContext(readFileSync(new URL("../"+file+".js", import.meta.url),"utf8"),sandbox);
 }
-
-function unique(values) {
-  return [...new Set(values.filter(Boolean))];
-}
-
-function tokenize(value) {
-  const source = normalize(value);
-  const tokens = new Set();
-  for (const fragment of source.split(/[\s,，、。；;：:|/]+/u).filter(Boolean)) {
-    for (const term of terms.map(normalize).sort((a, b) => b.length - a.length)) {
-      if (fragment.includes(term)) tokens.add(term);
-    }
-    if (fragment.length >= 2 && fragment.length <= 18) tokens.add(fragment);
-  }
-  return unique([...tokens]).sort((a, b) => b.length - a.length);
-}
-
-function scoreFamily(family, query) {
-  let score = 0;
-  const allTokens = [];
-  for (const field of fields) {
-    const tokens = tokenize(query[field] || "");
-    allTokens.push(...tokens);
-    const text = normalize(family.traits[field]);
-    const searchText = normalize(family.searchText);
-    for (const token of tokens) {
-      if (text.includes(token)) score += 12 + Math.min(6, token.length * 0.6);
-      else if (searchText.includes(token)) score += 4;
-    }
-  }
-  return { family, score, tokens: allTokens };
-}
-
-function top(query) {
-  return data.families
-    .map((family) => scoreFamily(family, query))
-    .sort((a, b) => b.score - a.score || a.family.number - b.family.number)
-    .slice(0, 5)
-    .map((item) => `${item.family.nameCn}:${item.score.toFixed(1)}`);
+const {query,scoreFamily,rank}=sandbox.window.Botany;
+function top(input) {
+  const tokens=query(input);
+  return data.families.map(f=>scoreFamily(f,tokens)).sort(rank).slice(0,5)
+    .map(item=>item.family.nameCn+":"+item.score);
 }
 
 const cases = [
